@@ -15,11 +15,12 @@ USB (EdgeTX USB Joystick → Gamepad API). Acro с рейтами Betaflight, ч
 моторов. Раунда нет. Главный вопрос — хочется ли летать дальше после пяти минут с пультом.
 Идея — [03_Ideas](../03_Ideas/tinywhoop_flight_playground_plan.md).
 
-**Статус** (2026-11-16): текущий план — Playground ([PG01…PG14](../../TinyWhoopPlayground/Docs/01_Specs/playground_master_plan.md)), следующий этап — PG01 «Замеры форм»; последний закрытый — процессный этап P1 «Документы на диете» (`process-p1`). Все этапы, теги и находки — в [журнале проекта](../../TinyWhoopPlayground/Docs/02_Journal/README.md).
+**Статус** (2026-11-16): текущий план — Playground ([PG01…PG14](../../TinyWhoopPlayground/Docs/01_Specs/playground_master_plan.md)), следующий этап — PG01 «Замеры форм»; последний закрытый — процессный этап P2 «Правила по путям» (`process-p2`: правила кода — в `.claude/rules/` по путям, загрузку пишет хук `InstructionsLoaded`). Все этапы, теги и находки — в [журнале проекта](../../TinyWhoopPlayground/Docs/02_Journal/README.md).
 
 ## Где что
 
-- `C:\Projects\Games\TinyWhoopPlayground\CLAUDE.md` — правила кода (из Template) и что это за игра.
+- `C:\Projects\Games\TinyWhoopPlayground\CLAUDE.md` — слои, замеры, процесс и что это за игра; правила кода по
+  областям (R3F, физика, звук, состояние) — `.claude/rules/*.md`, грузятся по путям (этап P2).
 - `Docs/01_Specs/master_plan.md` — видение, решения с авторами, автоматы ввода и полёта,
   формулы (рейты, моторы, микшер), этапы 1–8, риски.
 - `Docs/06_Reference/tinywhoop-rules.md` — правила только этой игры; первое, что там есть, —
