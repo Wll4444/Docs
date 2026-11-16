@@ -9,16 +9,17 @@
 проектов, и история, растущая на каждый этап, оплачивается в каждом чтении: у TinyWhoop она
 дошла до 23 строк и ~50 тыс. символов (решение владельца 2026-11-16 по предложению
 TinyWhoopPlayground, этап P1; механизм — [урок](../04_Lessons/2026-11-16-tinywhoop-line-ceiling-misses-a-growing-line.md)).
+Статус живёт только в карточке: таблица ниже его не повторяет — вторая копия устаревает молча.
 
-| проект | что это | стек | начат | статус (2026-09-30) |
-| --- | --- | --- | --- | --- |
-| [Tic-tac-toe](Tic-tac-toe.md) | крестики-нолики на кубе 3×3×3 | R3F, Zustand | 2026-04 | не развивается с 2026-05-01 |
-| [Rubiks-cube](Rubiks-cube.md) | Gryning — кубик Рубика с подсказками | R3F, Zustand | 2026-05 | сборка для itch.io, 2026-06-22 |
-| [Darts](Darts.md) | метательная трилогия: дартс → лук → ножи | R3F, Rapier, Zustand | 2026-06 | журнал до этапа 19 (лук) |
-| [Golf](Golf.md) | 3D-гольф, три лунки | R3F, Rapier, Zustand | 2026-09-11 | шесть этапов игры, очередь долга пуста |
-| [Template](Template.md) | шаблон прототипов с демо-броском | R3F, Rapier, Zustand | 2026-09-18 | харнесс A–C, debt-05 |
-| [Nature](Nature.md) | песочница: рельеф, биомы, растительность | R3F, Rapier, Zustand | 2026-09-25 | этап 4 (трава) |
-| [TinyWhoopPlayground](TinyWhoopPlayground.md) | симулятор полёта FPV-вупа с настоящего пульта | R3F, Rapier, Zustand, Gamepad API | 2026-10-01 | этап 1 (2026-10-02), следующий — ввод с пульта |
+| проект | что это | стек | начат |
+| --- | --- | --- | --- |
+| [Tic-tac-toe](Tic-tac-toe.md) | крестики-нолики на кубе 3×3×3 | R3F, Zustand | 2026-04 |
+| [Rubiks-cube](Rubiks-cube.md) | Gryning — кубик Рубика с подсказками | R3F, Zustand | 2026-05 |
+| [Darts](Darts.md) | метательная трилогия: дартс → лук → ножи | R3F, Rapier, Zustand | 2026-06 |
+| [Golf](Golf.md) | 3D-гольф, три лунки | R3F, Rapier, Zustand | 2026-09-11 |
+| [Template](Template.md) | шаблон прототипов с демо-броском | R3F, Rapier, Zustand | 2026-09-18 |
+| [Nature](Nature.md) | песочница: рельеф, биомы, растительность | R3F, Rapier, Zustand | 2026-09-25 |
+| [TinyWhoopPlayground](TinyWhoopPlayground.md) | симулятор полёта FPV-вупа с настоящего пульта | R3F, Rapier, Zustand, Gamepad API | 2026-10-01 |
 
 Cursor использовался только в двух первых проектах, дальше вся работа идёт в Claude Code.
 
