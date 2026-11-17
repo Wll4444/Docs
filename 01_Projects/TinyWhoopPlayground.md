@@ -4,7 +4,7 @@ path: C:\Projects\Games\TinyWhoopPlayground
 kind: прототип игры
 stack: R3F + Rapier + Zustand, Gamepad API
 started: 2026-10-01
-updated: 2026-11-16
+updated: 2026-11-17
 ---
 
 # TinyWhoopPlayground
@@ -15,7 +15,7 @@ USB (EdgeTX USB Joystick → Gamepad API). Acro с рейтами Betaflight, ч
 моторов. Раунда нет. Главный вопрос — хочется ли летать дальше после пяти минут с пультом.
 Идея — [03_Ideas](../03_Ideas/tinywhoop_flight_playground_plan.md).
 
-**Статус** (2026-11-16): текущий план — Playground ([PG01…PG14](../../TinyWhoopPlayground/Docs/01_Specs/playground_master_plan.md)), следующий этап — PG01 «Замеры форм»; последний закрытый — процессный этап P2 «Правила по путям» (`process-p2`: правила кода — в `.claude/rules/` по путям, загрузку пишет хук `InstructionsLoaded`). Все этапы, теги и находки — в [журнале проекта](../../TinyWhoopPlayground/Docs/02_Journal/README.md).
+**Статус** (2026-11-17): текущий план — Playground ([PG01…PG14](../../TinyWhoopPlayground/Docs/01_Specs/playground_master_plan.md)); PG01 «Замеры форм» — кандидат `stage-pg01-rc` (коллайдер и правило каждого класса формы площадки измерены в Rapier: [правила форм](../../TinyWhoopPlayground/Docs/01_Specs/playground_layout.md)), следующий — PG02 «Формы в контракте»; последний закрытый — процессный этап P2 «Правила по путям».
 
 ## Где что
 
