@@ -24,3 +24,11 @@ status: new
 и ожидания строить на этих чтениях, а не на `page.waitForFunction`. Жестами оставлять только то, что проверка делает намеренно:
 `page.click`, `page.keyboard`. Обязателен отрицательный контроль — та же страница без жеста должна дать «нет»; мутация,
 возвращающая чтения-жесты, должна его ронять.
+
+## Подтверждения
+
+- 2026-11-17, Nature, Б-1 (`npm run shot -- --no-autoplay`): чтения через `page.evaluate` (мутация) дали до первого жеста
+  `hasBeenActive: true`, но контекст остался `suspended`: в Nature `resume()` без события никто не зовёт. **Контроль только по
+  состоянию контекста эту мутацию пропустил бы**, ловит её проверка `navigator.userActivation.hasBeenActive` до жеста. Заодно
+  в закреплённом Chromium 151 `page.keyboard.press('x')` — активация, Escape — нет
+  ([отчёт Б-1](../Projects/Nature/02_Journal/stage-b1-player-browser.md), находки 2–3).

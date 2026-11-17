@@ -19,3 +19,7 @@ status: open
 
 **Чем рискуем, если не сделать.** Каждый новый прототип от шаблона наследует пустую страницу у части игроков, и ни юниты, ни
 харнесс этого не видят.
+
+Применено в Nature, Б-1, коммит `60710c9` (тег `stage-b1-rc`), 2026-11-17: `typeof` внутри `try` в двух сторах, `try` в
+`LanguageProvider`. Проверка — `npm run shot -- --no-storage` (до правки 0 canvas) и `src/store/storageRefused.test.tsx`.
+Template не тронут.
