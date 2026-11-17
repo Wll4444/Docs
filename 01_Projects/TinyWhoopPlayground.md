@@ -15,7 +15,7 @@ USB (EdgeTX USB Joystick → Gamepad API). Acro с рейтами Betaflight, ч
 моторов. Раунда нет. Главный вопрос — хочется ли летать дальше после пяти минут с пультом.
 Идея — [03_Ideas](../03_Ideas/tinywhoop_flight_playground_plan.md).
 
-**Статус** (2026-11-17): текущий план — Playground ([PG01…PG14](../../TinyWhoopPlayground/Docs/01_Specs/playground_master_plan.md)); PG01 «Замеры форм» — кандидат `stage-pg01-rc2`, замечания ревью Codex (круг 1) исправлены (коллайдер и правило каждого класса формы площадки измерены в Rapier: [правила форм](../../TinyWhoopPlayground/Docs/01_Specs/playground_layout.md)), следующий — PG02 «Формы в контракте»; последний закрытый — процессный этап P2 «Правила по путям».
+**Статус** (2026-11-17): текущий план — Playground ([PG01…PG14](../../TinyWhoopPlayground/Docs/01_Specs/playground_master_plan.md)); PG01 «Замеры форм» закрыт (`stage-pg01`, ревью Codex — два круга; коллайдер и правило каждого класса формы площадки измерены в Rapier: [правила форм](../../TinyWhoopPlayground/Docs/01_Specs/playground_layout.md)), следующий — PG02 «Формы в контракте»; последний закрытый — PG01.
 
 ## Где что
 
