@@ -47,3 +47,6 @@ status: confirmed
   находка 2): `npm run loading -- --preview` из PowerShell прошёл «6/6» с кодом 0 на dev вместо production — выдало только
   слово `(dev)` в строке итога; `npm run lint -- --version` вывел версию npm — флаг, известный npm, забирается молча, без
   `Unknown cli config`. Прямой `node scripts/loading.mjs --preview` — `(production)`. Ранее там же — ревью Codex L01b (`shot`).
+- 2026-11-17, Nature, ревью Б-1 ([файл](../Projects/Nature/02_Journal/reviews/stage-b1-codex.md)): `npm run shot --
+  --no-autoplay` из PowerShell прогнал обычный `idle`. Codex не засчитал прогон и запустил режимы через `node scripts/shot.mjs`.
+  Второе проявление в Nature; там это теперь долг D-26: прибор должен сам отказываться, когда npm забрал его флаг.
