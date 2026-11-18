@@ -41,3 +41,10 @@ status: open
 **Чем рискуем, если не сделать.** Отчёт закрывает критерий кадром, на котором критерия нет, а ревьюер, глядя на
 тот же PNG, соглашается. Это уже случалось в Golf: критерий формы проходил при живом дефекте. Здесь то же самое
 происходит в визуальной приёмке, где второго прибора нет.
+
+Применено в Nature, Б-3, коммиты `03c807e` (тег `stage-b3-rc`) и `c3345cf`, 2026-11-18, исполнитель — Codex: строка
+CLAUDE.md «A diff is a number, not a glance — break the claimed feature; its pixels must change where it appears»
+(потолок не вырос), пример в `Nature/Docs/06_Reference/screenshot-harness.md`. Проверка ревью: `idle` против
+`--vegetation=off` — 21.607% пикселей, на карте силуэты растений. Пример сначала был `npm run diff -- … --out=…`,
+который в PowerShell теряет `--out` (D-26 Nature, третье проявление). Теперь — `node scripts/diff.mjs …`. Строка в
+`02_Practices` не тронута, это решение владельца.
