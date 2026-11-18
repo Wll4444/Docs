@@ -24,3 +24,5 @@ status: new
 расхождения называть в отчёте, а не молча править.
 
 ## Подтверждения
+
+- 2026-11-19, TinyWhoopPlayground, PG03, ревью Codex (R7) — тот же корень с другой стороны: скрипт, «применявший поворот», писал и читал `rotation_euler`, а у объекта `rotation_mode = QUATERNION` — Эйлер не участвует, правка ничего не меняла. Поворот объекта читать и переносить через `matrix_basis` / `matrix_world`, в каком бы режиме он ни хранился ([отчёт](../../TinyWhoopPlayground/Docs/02_Journal/stage-pg03-blender-layout.md), «Ревью Codex»).
