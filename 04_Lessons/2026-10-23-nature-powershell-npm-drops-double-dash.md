@@ -50,3 +50,9 @@ status: confirmed
 - 2026-11-17, Nature, ревью Б-1 ([файл](../Projects/Nature/02_Journal/reviews/stage-b1-codex.md)): `npm run shot --
   --no-autoplay` из PowerShell прогнал обычный `idle`. Codex не засчитал прогон и запустил режимы через `node scripts/shot.mjs`.
   Второе проявление в Nature; там это теперь долг D-26: прибор должен сам отказываться, когда npm забрал его флаг.
+- 2026-11-26, TinyWhoopPlayground, ревью Codex D-97, R1 ([отчёт](../../TinyWhoopPlayground/Docs/02_Journal/stage-d97-pixel-identity.md),
+  «Ревью Codex»): `npm run pixels -- --against=<база>` из PowerShell снял набор без сравнения с базой и вышел с кодом 0 — команда
+  приёмки «до пикселя» прошла без единого сравнения. **Отказ прибора проверен:** npm кладёт съеденный флаг в окружение скрипта как
+  `npm_config_<флаг>`; драйвер, который видит его там и не видит в своих аргументах, выходит с кодом 2 и называет прямую команду
+  `node` (`argProblems`, `scripts/pixels.mjs`; поломка U1 — красная). Из bash флаг доходит, отказа нет. Третье проявление в
+  TinyWhoop (долг D-62) — по правилу реестра цель следующего этапа.
