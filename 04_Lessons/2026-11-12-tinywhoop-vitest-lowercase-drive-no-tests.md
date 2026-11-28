@@ -33,3 +33,7 @@ setup-файла обращается к другому экземпляру р�
 - 2026-11-17, Nature, Б-1: то же самое. Bash агента стоял в `/c/Projects/…`, и весь набор упал: 41 из 41 файла `no tests`
   с сообщением про `globalSetup`. Из PowerShell (`C:\`) тот же код дал 41 файл и 343 теста, все зелёные
   ([отчёт Б-1](../Projects/Nature/02_Journal/stage-b1-player-browser.md), находка 4).
+- 2026-11-28, TinyWhoop, этап долга debt-58: нагрузочный прибор `test:load` (`spawnSync` vitest с `cwd` от `import.meta.url`)
+  получил `c:\` из оболочки: 0 тестов в 3 прогонах полного набора, 31 мин замера впустую. Прибор теперь сам поднимает букву
+  диска в заглавную, `npm test` — нет ([отчёт debt-58](../Projects/TinyWhoopPlayground/02_Journal/stage-d58-pool-start.md),
+  находка 6).
