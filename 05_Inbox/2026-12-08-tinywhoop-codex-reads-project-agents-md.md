@@ -5,6 +5,10 @@ kind: practice
 status: open
 ---
 
+> **Владелец, 2026-12-08:** сделать этапом 4 ревью `CLAUDE.md` TinyWhoop, после этапа 3 «общие скилы»
+> ([claude-md-refactoring.md](../Projects/TinyWhoopPlayground/01_Specs/claude-md-refactoring.md), «Stage 4»). Статус
+> остаётся `open`, пока правка не перенесена в оба файла.
+
 # Вести ревьюера Codex к AGENTS.md проекта: у проекта на общем AGENTS.md файл `CLAUDE.md` — только заглушка `@AGENTS.md`
 
 **Почему.** С P5 все инструкции TinyWhoop — архитектура, команды, правила кода, процесс, ревью — лежат в `AGENTS.md`.
