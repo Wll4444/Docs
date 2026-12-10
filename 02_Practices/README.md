@@ -13,13 +13,13 @@
 
 | практика | коротко | откуда | канон |
 | --- | --- | --- | --- |
-| Этап = чат = отчёт = коммит + тег | один этап закрывается одним коммитом с тегом до закрытия чата | Golf: этапы 3–5 ушли одним коммитом, «конец этапа 4» больше нигде не существует | Template `CLAUDE.md` → Process; [ретроспектива Golf](../Projects/Golf/02_Journal/retrospective.md) |
+| Этап = чат = отчёт = коммит + тег | один этап закрывается одним коммитом с тегом до закрытия чата | Golf: этапы 3–5 ушли одним коммитом, «конец этапа 4» больше нигде не существует | Template `AGENTS.md` → Process; [ретроспектива Golf](../Projects/Golf/02_Journal/retrospective.md) |
 | План — отдельной сессией | до кода; с разделом «чего не будет» (с причиной для каждого пункта) и «что сломается» | Golf | [master_plan_TEMPLATE](../Projects/Template/01_Specs/master_plan_TEMPLATE.md) |
 | Реестр долга, правило третьего раза | один реестр; долг, проявившийся трижды, становится целью следующего этапа без обсуждения | Golf | [debt.md Template](../Projects/Template/01_Specs/debt.md) |
 | Журнал с оглавлением | `02_Journal/README.md`: таблица этапов вместо пересказа | Golf | [журнал Template](../Projects/Template/02_Journal/README.md) |
-| Потолок CLAUDE.md в 200 строк и в символах + `<project>-rules.md` | в CLAUDE.md только то, что переживёт смену игры; правила конкретной игры лежат отдельно; потолок — в строках, символах (`wc -m`) и длине строки, около текущего размера, без запаса | Golf, долг D-12: CLAUDE.md дорос до 987 строк; TinyWhoop P1: строка Status в 9 500 символов при соблюдённых 200 строках ([урок](../04_Lessons/2026-11-16-tinywhoop-line-ceiling-misses-a-growing-line.md)) | Template `CLAUDE.md`, шапка; TinyWhoop — тест `scripts/claudeMd.test.mjs` в `npm test` |
+| Потолок CLAUDE.md в 200 строк и в символах + `<project>-rules.md` | в CLAUDE.md только то, что переживёт смену игры; правила конкретной игры лежат отдельно; потолок — в строках, символах (`wc -m`) и длине строки, около текущего размера, без запаса | Golf, долг D-12: CLAUDE.md дорос до 987 строк; TinyWhoop P1: строка Status в 9 500 символов при соблюдённых 200 строках ([урок](../04_Lessons/2026-11-16-tinywhoop-line-ceiling-misses-a-growing-line.md)) | Template `AGENTS.md`, шапка; TinyWhoop — тест `scripts/claudeMd.test.mjs` в `npm test` |
 | Последний этап играет человек | его ввод записывается числами | Template, этап C | [playtest.md](../Projects/Template/06_Reference/playtest.md) |
-| `/write-stage-report` | отчёт пишется, пока контекст ещё в чате; этап закрывают реестр долга, оглавление журнала, тег и вопрос «есть ли урок для других проектов» → `04_Lessons` | Rubiks-cube → все; одна версия с 2026-10-01 (Inbox от Template) | `~/.claude/commands/write-stage-report.md` — одна на все проекты, вне git. Своё у проекта (папка журнала, реестр долга, имена тегов, потолок CLAUDE.md) команда читает из его `CLAUDE.md`; чего у проекта нет, тот шаг пропускается |
+| `/write-stage-report` | отчёт пишется, пока контекст ещё в чате; этап закрывают реестр долга, оглавление журнала, тег и вопрос «есть ли урок для других проектов» → `04_Lessons` | Rubiks-cube → все; одна версия с 2026-10-01 (Inbox от Template) | `~/.claude/commands/write-stage-report.md` — одна на все проекты, вне git. Своё у проекта (папка журнала, реестр долга, имена тегов, потолок CLAUDE.md) команда читает из его `AGENTS.md` (до 2026-12-10 — `CLAUDE.md`); чего у проекта нет, тот шаг пропускается |
 | `/new-prototype` | копия шаблона → новый прототип: переименование, сброс реестров, план | Golf, Template, Nature (три разные версии) | `Template/.claude/commands/new-prototype.md` |
 
 ## Измерения
@@ -28,9 +28,9 @@
 | --- | --- | --- | --- |
 | Скриншот-харнесс | `npm run shot`: настоящая игра в настоящем браузере без окна; PNG надо смотреть глазами | Darts | [screenshot-harness.md](../Projects/Template/06_Reference/screenshot-harness.md) |
 | Калибровка `--table --check` | число живёт в `calibration.json`, проверка перемеряет заново против закоммиченной записи | Golf, этап H2 | [calibration.md](../Projects/Template/06_Reference/calibration.md) |
-| Проверка проверяется поломкой | мутация того, что проверка сторожит, должна сделать её красной | Template: харнесс A, debt-05 | `scripts/mutate.mjs` Template, Template `CLAUDE.md` → Measuring |
+| Проверка проверяется поломкой | мутация того, что проверка сторожит, должна сделать её красной | Template: харнесс A, debt-05 | `scripts/mutate.mjs` Template, Template `AGENTS.md` → Measuring |
 | Diff как число и место | сколько пикселей изменилось и **где** | Nature, этап 3 → Template `harness-d` | `scripts/diff.mjs` Template (`npm run diff`) |
-| «Измерено» — свойство кода и сцены | всё унаследованное (уровни качества, AO, bloom, калибровка) перемеряется в новой сцене | Golf: AO съедал 62% кадра ради 0.08% пикселей | Template `CLAUDE.md` → Measuring |
+| «Измерено» — свойство кода и сцены | всё унаследованное (уровни качества, AO, bloom, калибровка) перемеряется в новой сцене | Golf: AO съедал 62% кадра ради 0.08% пикселей | Template `AGENTS.md` → Measuring |
 
 ## Архитектура
 
@@ -38,7 +38,7 @@
 | --- | --- | --- | --- |
 | Слои `config → game → audio → store → components → dev` | игровая логика чистая и тестируется в Node | Darts, Template | [architecture.md](../Projects/Template/06_Reference/architecture.md) |
 | Последовательность — тоже правило | порядок шагов броска или удара вынесен в редьюсер в `game/` | Golf D-07 → Template debt-05 | [stage-d05](../Projects/Template/02_Journal/stage-d05-throw-cycle.md) |
-| Дисциплина физики Rapier | заморозка тела в конце движения, события измеряются с частотой физики, больше одного предохранителя | Golf, Darts | Template `CLAUDE.md` → Physics |
+| Дисциплина физики Rapier | заморозка тела в конце движения, события измеряются с частотой физики, больше одного предохранителя | Golf, Darts | Template `AGENTS.md` → Physics |
 
 ## Кто что уже внедрил
 
