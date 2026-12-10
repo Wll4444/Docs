@@ -45,7 +45,7 @@ D-06 закрыты); у вида с земли до этого не было т
 
 ## Где что
 
-- `C:\Projects\Games\Nature\CLAUDE.md`
+- `C:\Projects\Games\Nature\AGENTS.md`
 - [master_plan.md](../Projects/Nature/01_Specs/master_plan.md)
 - [nature-rules.md](../Projects/Nature/06_Reference/nature-rules.md) — правила только этого проекта
 - [debt.md](../Projects/Nature/01_Specs/debt.md)

@@ -44,7 +44,7 @@ function git(...args) {
 }
 
 const PRACTICES = [
-  ['CLAUDE.md', has('CLAUDE.md')],
+  ['AGENTS.md (до 2026-12-10 — CLAUDE.md)', has('AGENTS.md') || has('CLAUDE.md')],
   ['правила прототипа `*-rules.md`', hasMatch('Docs/06_Reference', /-rules\.md$/)],
   ['мастер-план', hasMatch('Docs/01_Specs', /master_plan\.md$/)],
   ['реестр долга `debt.md`', has('Docs', '01_Specs', 'debt.md')],

@@ -18,7 +18,7 @@ Template, 2026-09-30) и этапы долга D-01, D-03, D-07 закрыты, 
 
 ## Где что
 
-- `C:\Projects\Games\Golf\CLAUDE.md` — общие правила, потолок 200 строк
+- `C:\Projects\Games\Golf\AGENTS.md` — общие правила, потолок 200 строк
 - [master_plan.md](../Projects/Golf/01_Specs/master_plan.md) — план, решения, машина состояний, счёт
 - [golf-rules.md](../Projects/Golf/06_Reference/golf-rules.md) — правила только этого прототипа
 - [debt.md](../Projects/Golf/01_Specs/debt.md) — реестр долга

@@ -2,7 +2,7 @@
 date: 2026-12-10
 from: TinyWhoopPlayground, план процессного этапа P8 «Роли без имён агентов и один корневой AGENTS.md» (side, ветка `process/p8a-role-contracts`)
 kind: practice
-status: open
+status: done
 ---
 
 > **Владелец, 2026-12-10, в чате плана P8:** принято, вариант А — Claude правит общие файлы и коммитит по этому
@@ -10,6 +10,13 @@ status: open
 >
 > **Применено, часть 1 (P8a):** TinyWhoopPlayground, 2026-12-10, `process-p8a` — `00_Reference/roles/`, протокол ревью,
 > `README.md` (коммит этапа в `Docs`); корневой `AGENTS.md` — коммит `1a55ae4` в `C:\Projects\Games`. Часть 2 — P8b.
+>
+> **Применено, часть 2 (P8b), иначе, чем в п. 2 ниже:** TinyWhoopPlayground, 2026-12-10, `process-p8b`. Проба шага 0:
+> корневой `CLAUDE.md` из строки `@AGENTS.md` не раскрывается (импорт выше корня проекта — внешний, без одобрения
+> молча пропускается), а `AGENTS.md` Claude Code читает сам, пока в цепочке нет ни одного `CLAUDE.md`. Решение владельца
+> в чате P8b — отказаться от `CLAUDE.md` совсем, всеми проектами сразу. Корень — коммит `31674a0`; Golf `5ecdd2d`,
+> Darts `0700573`, Rubiks-cube `44f28cb`, Template `9e46d62`, Nature `41bb047` (`develop` каждого); `Docs` — коммит
+> этапа. Остаток — [предложение о прозе проектов](2026-12-10-tinywhoop-claude-md-mentions-after-p8b.md).
 
 # Роль агента — контрактом без имени агента, а корневые `CLAUDE.md` и `AGENTS.md` — одним `AGENTS.md` для всех агентов
 

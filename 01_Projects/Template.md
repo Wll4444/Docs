@@ -21,7 +21,7 @@ updated: 2026-09-30
 
 ## Где что
 
-- `C:\Projects\Games\Template\CLAUDE.md` — правила, которые переживают смену игры: слои,
+- `C:\Projects\Games\Template\AGENTS.md` — правила, которые переживают смену игры: слои,
   R3F, физика, как измерять, как вести этап. Это самая полная версия общих правил.
 - [demo-rules.md](../Projects/Template/06_Reference/demo-rules.md) — правила только демо
 - [master_plan_TEMPLATE.md](../Projects/Template/01_Specs/master_plan_TEMPLATE.md) — заготовка плана прототипа

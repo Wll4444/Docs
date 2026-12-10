@@ -20,7 +20,7 @@ updated: 2026-09-30
 
 ## Где что
 
-- `C:\Projects\Games\Rubiks-cube\CLAUDE.md` — архитектура: целочисленные позиции кубиков,
+- `C:\Projects\Games\Rubiks-cube\AGENTS.md` — архитектура: целочисленные позиции кубиков,
   перестановки цветов, анимация через временный pivot, `BOARD.md`
 - [rubiks_cube_plan.md](../Projects/Rubiks-cube/01_Specs/rubiks_cube_plan.md)
 

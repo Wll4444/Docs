@@ -20,7 +20,7 @@ code and closed nothing ([lesson](../../04_Lessons/2026-11-18-nature-codex-imple
   history, move an existing tag or skip hooks (`--no-verify`).
 - Measured baselines (calibration records) change only when the plan says so, in their own commit.
 - Do only the section. Anything else that seems needed goes to the report as «out of plan», or ask the owner.
-- Other projects' repositories are read-only; shared `Docs/` — by the rules of C:/Projects/Games/CLAUDE.md.
+- Other projects' repositories are read-only; shared `Docs/` — by the rules of C:/Projects/Games/AGENTS.md.
 
 ## Order of work
 

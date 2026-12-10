@@ -20,7 +20,7 @@ updated: 2026-09-30
 
 ## Где что
 
-- `C:\Projects\Games\Darts\CLAUDE.md`, `BOARD.md` — трекер: бэклог, баги, идеи
+- `C:\Projects\Games\Darts\AGENTS.md`, `BOARD.md` — трекер: бэклог, баги, идеи
 - [darts_master_plan.md](../Projects/Darts/01_Specs/darts_master_plan.md) — единственный источник правды
 - [bow_mode_plan.md](../Projects/Darts/01_Specs/bow_mode_plan.md), [knife_mode_plan.md](../Projects/Darts/01_Specs/knife_mode_plan.md)
 - [review-track-stages-01-14.md](../Projects/Darts/02_Journal/review-track-stages-01-14.md) — обзор этапов 1–14
