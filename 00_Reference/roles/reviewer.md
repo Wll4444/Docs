@@ -8,7 +8,8 @@
 
 - The commit under review: a tag `<stage>-rc` on a clean `git status`, or a BASE..HEAD the owner names; the stage's
   report with its checks and known limits.
-- The project's AGENTS.md and the rule files it names; the plan's section and acceptance criteria.
+- The project's AGENTS.md and the rule files it names; the plan's section and acceptance criteria; the project's
+  debt register — a finding already deferred, or a debt at its threshold, is named as such.
 - The procedure: [review protocol](../codex-review-workflow.md). A cloud review needs the shared context supplied
   inside its repository.
 

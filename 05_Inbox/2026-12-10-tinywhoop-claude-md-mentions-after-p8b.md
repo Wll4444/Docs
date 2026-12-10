@@ -32,6 +32,8 @@ status: open
 - **Nature (28):** `Docs/06_Reference/codex-implementation.md` (ещё и ссылка на
   [implementer.md](../00_Reference/roles/implementer.md) — P8a), `nature-rules.md`, `README.md`, `scripts/calibration.mjs`,
   `diff.mjs`, `scan.mjs`, `shot.mjs`, 21 файл в `src/` (комментарии «CLAUDE.md»).
+  2026-12-11: в `codex-implementation.md` «Прочитать» и строка **Status** теперь ведут в `AGENTS.md` — P8b, ревью Codex
+  R4, Nature `46deae4`; ссылка на implementer.md — ещё нет.
 - **Rubiks-cube:** нет.
 - **TinyWhoop main и gh:** придут со слиянием `develop`; при конфликте «изменён / удалён» в `CLAUDE.md` правки ветки
   (main — 1 строка, gh — 5) переносятся в `AGENTS.md`.
