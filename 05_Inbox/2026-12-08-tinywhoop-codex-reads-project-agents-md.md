@@ -2,12 +2,19 @@
 date: 2026-12-08
 from: TinyWhoopPlayground, процессный этап P5 «Общий AGENTS.md» (тег `process-p5`)
 kind: practice
-status: open
+status: accepted 2026-12-10
 ---
 
 > **Владелец, 2026-12-08:** сделать этапом 4 ревью `CLAUDE.md` TinyWhoop, после этапа 3 «общие скилы»
 > ([claude-md-refactoring.md](../Projects/TinyWhoopPlayground/01_Specs/claude-md-refactoring.md), «Stage 4»). Статус
 > остаётся `open`, пока правка не перенесена в оба файла.
+>
+> **Применено в TinyWhoopPlayground, процесс P7 (тег `process-p7`), 2026-12-10** — по принятому владельцем предложению,
+> с текстом, исправленным после пробы: правила называет `AGENTS.md` проекта (условие ниже, «`CLAUDE.md` — строка
+> `@AGENTS.md`», требовало открыть `CLAUDE.md`). `Games/AGENTS.md` и `Games/CLAUDE.md` — коммит `f5f2331` в
+> `C:\Projects\Games`; протокол ревью Codex — коммит этого этапа в `Docs`. Сверх предложения: строка 18 `Games/AGENTS.md`
+> (обязанности «in CLAUDE.md») и строка 6 `Games/CLAUDE.md`.
+> [Отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-p7-codex-agents-md.md).
 
 # Вести ревьюера Codex к AGENTS.md проекта: у проекта на общем AGENTS.md файл `CLAUDE.md` — только заглушка `@AGENTS.md`
 
