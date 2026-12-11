@@ -23,8 +23,8 @@ USB (EdgeTX USB Joystick → Gamepad API). Acro с рейтами Betaflight, ч
 
 - `C:\Projects\Games\TinyWhoopPlayground\AGENTS.md` — все инструкции для Claude, Codex и Gemini: слои, замеры,
   процесс, ревью; правила кода по областям (R3F, физика, звук, состояние) — его разделы «Coding rules». Claude Code читает
-  его сам — `CLAUDE.md` нет (этап P8b, в `develop` с 2026-12-11; до него, с P5, — строка `@AGENTS.md`); копии main и gh —
-  после своего слияния с `develop`, до него у них прежний `CLAUDE.md` и `.claude/rules/` (на 2026-12-11 обе ещё не слиты и с P5; долг D-233).
+  его сам — `CLAUDE.md` нет (этап P8b, в `develop` с 2026-12-11; до него, с P5, — строка `@AGENTS.md`); копии main и gh
+  слили `develop` 2026-12-11 (`5b0824c`, `15fb82a`; долг D-233 закрыт), `CLAUDE.md` нет и там.
 - `.agents/skills/` — скилы `start-stage` (вход в этап) и `write-stage-report` (отчёт и закрытие, с посадкой в
   `develop`), один текст для Claude, Codex и Gemini; `.claude/skills/` — их копия для Claude, `npm run skills`, сверка в
   `npm test` (этап P6, в `develop` с 2026-12-09).
