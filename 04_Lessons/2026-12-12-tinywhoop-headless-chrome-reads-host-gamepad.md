@@ -15,3 +15,5 @@ status: new
 **Как применить.** В каждом контексте Playwright, открывающем реальные страницы с опросом `navigator.getGamepads()` (без тестового флага, отключающего опрос), подменять `navigator.getGamepads` через `context.addInitScript` на управляемый массив (пустой `[]` по умолчанию или фикстуру контроллера).
 
 ## Подтверждения
+
+- 2026-12-13, TinyWhoopPlayground, этап TE06 (`5da935b`, `3d224bd`, тег `stage-te06`) — долг `D-238` закрыт единым `context.addInitScript` (сначала подставной пульт контроля, затем заглушка `navigator.getGamepads = () => []`, т. к. порядок нескольких `addInitScript` в Playwright не гарантирован — Codex R5); см. [отчёт TE06](../Projects/TinyWhoopPlayground/02_Journal/stage-te06-points-alternatives.md).
