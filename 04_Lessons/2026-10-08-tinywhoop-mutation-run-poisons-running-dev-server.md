@@ -32,3 +32,9 @@ leva под `?e2e=1&debug=1`, горизонт на −212.49 px, «0 flights co
   правило. Строки вынесены из журнала, повтор прогона шёл с опросом портов перед каждой поломкой. Сервер надо проверять и во
   время прогона, а не только на старте ([отчёт D-128](../Projects/TinyWhoopPlayground/02_Journal/stage-d128-spin-after-disarm.md),
   находка 6; долг D-133).
+- 2026-12-17, TinyWhoop, этап GH01: тот же класс без мутаций — правки самого агента. `node scripts/shot.mjs --table=quick
+  --check` поднял dev-сервер из копии gh, а агент в это время правил `src/config/race.ts`, `src/game/` и `src/dev/route.ts`:
+  HMR перезагружал страницу посреди строк, `wall-4k3` и `turtle-4k3` упали без замера («the page did not say which world it
+  built», таймаут скриншота). Повтор на чистом `develop` без правок — 27 из 27. Пока харнесс снимает из копии, не править
+  модули, которые грузит страница; файл вне её графа (тест, справочник) — можно, страница его не видит
+  ([отчёт GH01](../Projects/TinyWhoopPlayground/02_Journal/stage-gh01-track-line.md), находка 6).
