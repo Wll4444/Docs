@@ -1,6 +1,6 @@
 ---
 date: 2026-10-27
-source: TinyWhoopPlayground, этап L07.2 (ревью Codex L07, R1; долг D-52), отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-l07.2-human-frames.md`
+source: TinyWhoopPlayground, этап L07.2 (ревью Codex L07, R1; долг D-52), отчёт `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l07.2-human-frames.md`
 tags: [performance, harness, testing, physics]
 applies: проекты, где счёт по кадрам (рывки, задержка, время на экране) закрывается на переходе состояния — конце раунда, броска, вылета, — а переход приходит из шага физики или обработчика ввода
 status: new

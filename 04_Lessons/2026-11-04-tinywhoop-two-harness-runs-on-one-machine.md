@@ -1,6 +1,6 @@
 ---
 date: 2026-11-04
-source: TinyWhoopPlayground, этап долга D-31 (ветка `stage/d31-harness-lock`, RC `debt-31-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-d31-harness-lock.md`
+source: TinyWhoopPlayground, этап долга D-31 (ветка `stage/d31-harness-lock`, RC `debt-31-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/debt/stage-d31-harness-lock.md`
 tags: [harness, process, tooling, agents]
 applies: проекты, где два чата или два worktree работают на одной машине и гоняют браузерный прибор (скриншоты, калибровка, цена кадра)
 status: new

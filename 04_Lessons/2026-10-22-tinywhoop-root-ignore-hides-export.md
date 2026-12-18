@@ -12,7 +12,7 @@ status: new
 На этой Windows-машине `git check-ignore -v public/models/warehouse/rack-bay.glb` показал,
 что оно скрывает и сохранённый экспорт в `public/models`. Локальная сборка и загрузка GLB
 работали, но следующий checkout не получил бы модель. Исправлено на `/Models/`.
-Доказательства и исходный scope — [отчёт L04a](../../TinyWhoopPlayground/Docs/02_Journal/stage-l04a-module-export.md).
+Доказательства и исходный scope — [отчёт L04a](../../TinyWhoopPlayground/Docs/02_Journal/levels/stage-l04a-module-export.md).
 
 **Почему важно другим.** Локальная воспроизводимость экспорта не доказывает полноту
 набора файлов в Git. Незафиксированное к корню имя каталога может совпасть в любом

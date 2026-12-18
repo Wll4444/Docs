@@ -12,7 +12,7 @@ status: new
 «3 494 символа». Скрипт `measure` проекта, который считает кодовые точки, дал 3 470: разница — 12 кириллических букв и
 длинные тире по 2–3 байта. В Git Bash на этой машине `LANG` и `LC_ALL` не заданы, и `wc` работает в локали `C`:
 `printf 'абв\n' | wc -m` — 7, а с `LC_ALL=C.UTF-8` — 4. Числа контрактов ролей P8a, снятые тем же `wc -m`, тоже байты.
-Замер и поправка — [отчёт P8b](../Projects/TinyWhoopPlayground/02_Journal/stage-p8b-root-agents-md.md), находка 6.
+Замер и поправка — [отчёт P8b](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p8b-root-agents-md.md), находка 6.
 
 **Почему важно другим.** Потолки файлов, которые читает каждый агент, заданы в символах, а мерить их предписано
 `wc -m`: корневой `AGENTS.md` (шапка), практика «Потолок `AGENTS.md`» в [02_Practices](../02_Practices/README.md).

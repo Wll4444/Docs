@@ -12,7 +12,7 @@ status: new
 (`world.intersectionsWithPoint`), а точка сбоку — снаружи. Первая половина краснела: ни одного коллайдера ни в одной точке.
 Сцена запросов Rapier (широкая фаза) строится шагом мира; до первого `world.step()` она пуста, хотя коллайдеры созданы и
 `world.colliders` их перечисляет. Один шаг перед запросами — и проверка зелёная
-([отчёт R01](../../TinyWhoopPlayground/Docs/02_Journal/stage-r01-track-data.md), «Находки»).
+([отчёт R01](../../TinyWhoopPlayground/Docs/02_Journal/race/stage-r01-track-data.md), «Находки»).
 
 **Почему важно другим.** Опасна не красная половина, а зелёная: проверка «здесь ничего нет» (точка снаружи, луч мимо,
 проём свободен) на несобранной сцене проходит при любом мире — даже если коллайдер стоит не там или повёрнут не так. В
@@ -24,4 +24,4 @@ status: new
 
 ## Подтверждения
 
-- 2026-11-20, TinyWhoopPlayground, PG04, круг 2 ревью Codex (тест R10) — **другой исход той же ловушки: не «пусто», а паника.** На мире площадки, собранном и не шагнувшем, `world.projectPoint` упал в wasm с `RuntimeError: unreachable` (rapier3d-compat, широкая фаза), а не вернул пустой ответ. Шаг (бросок) до запроса — и тест зелёный. Ход — `TinyWhoopPlayground/Docs/02_Journal/stage-pg04-playground-checks.md`, «Ревью Codex, круг 2».
+- 2026-11-20, TinyWhoopPlayground, PG04, круг 2 ревью Codex (тест R10) — **другой исход той же ловушки: не «пусто», а паника.** На мире площадки, собранном и не шагнувшем, `world.projectPoint` упал в wasm с `RuntimeError: unreachable` (rapier3d-compat, широкая фаза), а не вернул пустой ответ. Шаг (бросок) до запроса — и тест зелёный. Ход — `TinyWhoopPlayground/Docs/02_Journal/playground/stage-pg04-playground-checks.md`, «Ревью Codex, круг 2».

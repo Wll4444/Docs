@@ -1,6 +1,6 @@
 ---
 date: 2026-10-14
-source: TinyWhoopPlayground, этап 7 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-07-motor-sound.md`)
+source: TinyWhoopPlayground, этап 7 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-07-motor-sound.md`)
 tags: [audio, input, ui]
 applies: браузерные игры, где играют геймпадом или пультом (Gamepad API) и есть звук
 status: new
@@ -30,12 +30,12 @@ status: new
   всякая. Escape активации не даёт, а обработчик разблокировки с `{ once: true }` (шаблон, `useGameSounds.ts`) тратится на неё —
   дальше звук запускает только клик. Снимать обработчик — только когда контекст стал `running`; проверять на настоящем
   `AudioContext` под `--autoplay-policy=document-user-activation-required`, не выставляя состояние в сторе руками.
-- 2026-10-19, TinyWhoopPlayground, этап L01b (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-l01b-main-menu.md`) — выход
+- 2026-10-19, TinyWhoopPlayground, этап L01b (отчёт `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l01b-main-menu.md`) — выход
   для игры под пульт: **меню с кнопкой «Играть», которое открывает игру переходом на том же origin**. Chrome переносит активацию
   через такой переход: `AudioContext` новой страницы рождается `running`, без клавиши на ней; та же страница, открытая
   напрямую, — `suspended`. Измерено в headless и headed Chrome; Firefox и Safari не проверялись. Мерить — чтениями, которые
   сами не жест (урок [2026-10-19-tinywhoop-playwright-evaluate-is-a-user-gesture](2026-10-19-tinywhoop-playwright-evaluate-is-a-user-gesture.md)).
-- 2026-11-06, TinyWhoopPlayground, ревью Codex этапа R04 (R1, P2; отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-r04-flight-hints.md`)
+- 2026-11-06, TinyWhoopPlayground, ревью Codex этапа R04 (R1, P2; отчёт `TinyWhoopPlayground/Docs/02_Journal/race/stage-r04-flight-hints.md`)
   — вторая сторона той же дыры: **короткий звук, запрошенный на ждущем контексте, не теряется, а копится.** Буферный источник,
   запущенный при `suspended`, встаёт на остановленные аудиочасы и играет в момент разблокировки — у пилота, долетевшего пультом
   несколько ворот до первой клавиши, первое R выпустило сигналы всех ворот сброшенной попытки разом (Codex: пик мастер-выхода

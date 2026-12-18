@@ -1,6 +1,6 @@
 ---
 date: 2026-11-26
-source: TinyWhoopPlayground, этап долга D-62, разбор ревью Codex, круг 1 (`TinyWhoopPlayground/Docs/02_Journal/stage-d62-flag-reaches-driver.md`)
+source: TinyWhoopPlayground, этап долга D-62, разбор ревью Codex, круг 1 (`TinyWhoopPlayground/Docs/02_Journal/debt/stage-d62-flag-reaches-driver.md`)
 tags: [tooling, agents, process]
 applies: все проекты на Windows, где для ревью или воспроизведения делают `git worktree` и подключают `node_modules` основной копии ссылкой (junction, `mklink /J`)
 status: new

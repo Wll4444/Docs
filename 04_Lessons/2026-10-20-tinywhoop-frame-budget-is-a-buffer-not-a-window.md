@@ -1,6 +1,6 @@
 ---
 date: 2026-10-20
-source: TinyWhoopPlayground, этапы L02b и L02c (кандидаты `stage-l02b-rc`, `stage-l02c-rc`), отчёты `TinyWhoopPlayground/Docs/02_Journal/stage-l02b-shadows-frame-cost.md`, `stage-l02c-reference-buffer.md`
+source: TinyWhoopPlayground, этапы L02b и L02c (кандидаты `stage-l02b-rc`, `stage-l02c-rc`), отчёты `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l02b-shadows-frame-cost.md`, `stage-l02c-reference-buffer.md`
 tags: [performance, rendering, harness, process]
 applies: проекты с бюджетом кадра на GPU и попиксельной постобработкой (AO, блум, MSAA), которые мерят харнессом на фиксированном размере
 status: new

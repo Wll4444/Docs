@@ -1,6 +1,6 @@
 ---
 date: 2026-10-29
-source: TinyWhoopPlayground, этап L09, ревью Codex R1/R2 (`TinyWhoopPlayground/Docs/02_Journal/reviews/stage-l09-codex.md`, кандидат `235b284`)
+source: TinyWhoopPlayground, этап L09, ревью Codex R1/R2 (`TinyWhoopPlayground/Docs/02_Journal/levels/reviews/stage-l09-codex.md`, кандидат `235b284`)
 tags: [process, docs, agents, release]
 applies: проекты, которые пишут инструкцию восстановления, выпуска или повторного экспорта для следующего чата или человека
 status: new
@@ -13,7 +13,7 @@ status: new
 прогоне были, а в тексте нет. Первый: переход в созданную копию. Без него `npm ci` и остальное идут в исходной
 папке. Второй: сравнение хешей моделей, которое автор делал вручную, а записал комментарием к команде, ничего не
 сравнивающей. Ещё блок восстанавливал движущуюся ветку `develop`, а не проверенный коммит.
-[Отчёт L09](../../TinyWhoopPlayground/Docs/02_Journal/stage-l09-process-doc.md), «Ревью Codex».
+[Отчёт L09](../../TinyWhoopPlayground/Docs/02_Journal/levels/stage-l09-process-doc.md), «Ревью Codex».
 
 **Почему важно другим.** Автор проверяет процедуру своими руками и обходит пробелы, не замечая их: знает, в какой
 он папке, и помнит, что сверил хеш. Отчёт честно пишет «проверено», а следующий исполнитель получает другой текст.

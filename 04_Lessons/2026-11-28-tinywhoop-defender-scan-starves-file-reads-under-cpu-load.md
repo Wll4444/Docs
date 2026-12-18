@@ -1,6 +1,6 @@
 ---
 date: 2026-11-28
-source: TinyWhoopPlayground, этап долга debt-58 (ветка `stage/debt-58-pool-start`, кандидат `debt-58-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-d58-pool-start.md`
+source: TinyWhoopPlayground, этап долга debt-58 (ветка `stage/debt-58-pool-start`, кандидат `debt-58-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/debt/stage-d58-pool-start.md`
 tags: [testing, tooling, windows, performance]
 applies: проекты на Windows, которые гоняют vitest (особенно с окружением jsdom), сборку или любой инструмент с тысячами синхронных чтений файлов рядом с нагрузкой CPU; все, у кого есть нагрузочный прибор из процессов, крутящих CPU
 status: new

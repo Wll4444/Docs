@@ -1,6 +1,6 @@
 ---
 date: 2026-10-16
-source: TinyWhoopPlayground, этап L01 (Docs/02_Journal/stage-l01-level-isolation.md)
+source: TinyWhoopPlayground, этап L01 (Docs/02_Journal/levels/stage-l01-level-isolation.md)
 tags: [harness, testing, input]
 applies: проекты, где харнесс подменяет ввод с отметкой времени и ждёт «сэмпл не раньше установки»
 status: new

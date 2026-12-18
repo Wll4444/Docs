@@ -1,6 +1,6 @@
 ---
 date: 2026-10-19
-source: TinyWhoopPlayground, этап L01b (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-l01b-main-menu.md`, находка 3)
+source: TinyWhoopPlayground, этап L01b (отчёт `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l01b-main-menu.md`, находка 3)
 tags: [harness, playwright, playlog, testing]
 applies: проекты с журналом человека на dev-сервере (шаблонный `playlog`) и драйвером на Playwright, который ходит без `?e2e=1`
 status: new

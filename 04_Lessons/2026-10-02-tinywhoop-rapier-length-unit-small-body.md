@@ -1,6 +1,6 @@
 ---
 date: 2026-10-02
-source: TinyWhoopPlayground, этап 1 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-01-room-and-drone.md`)
+source: TinyWhoopPlayground, этап 1 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-01-room-and-drone.md`)
 tags: [physics, testing]
 applies: проекты на Rapier (`@react-three/rapier`, `rapier3d-compat`), где тело меньше ~10 см и важно, где оно лежит
 status: new

@@ -1,6 +1,6 @@
 ---
 date: 2026-10-13
-source: TinyWhoopPlayground, этап 6 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-06-impacts-and-turtle.md`, `scripts/calibration.mjs`, `src/dev/scenarios.ts`)
+source: TinyWhoopPlayground, этап 6 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-06-impacts-and-turtle.md`, `scripts/calibration.mjs`, `src/dev/scenarios.ts`)
 tags: [physics, harness, testing]
 applies: проекты на Rapier с записью калибровки, где в записи есть жёсткие удары, крушения, кувырки
 status: new

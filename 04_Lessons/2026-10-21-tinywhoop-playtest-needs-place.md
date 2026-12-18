@@ -1,6 +1,6 @@
 ---
 date: 2026-10-21
-source: TinyWhoopPlayground, этап L03 (кандидат `stage-l03-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-l03-first-flight.md`, находка 1
+source: TinyWhoopPlayground, этап L03 (кандидат `stage-l03-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l03-first-flight.md`, находка 1
 tags: [process, harness, testing, physics]
 applies: проекты с плейтестом человека в пространственном уровне (полёт, гольф, прохождение), где журнал пишет счётчики, но не координаты
 status: new

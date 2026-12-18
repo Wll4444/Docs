@@ -10,7 +10,7 @@ status: open
 **Почему.** В TinyWhoopPlayground после этапа P4 статус каждой копии хранилища (main, side, gh) живёт в своём файле
 `Docs/02_Journal/status/<папка>.md`. Файл пишет закрытие этапа этой копии в коммите этапа, а проверяет
 `node scripts/folderStatus.mjs --check <папка>` ([README статуса](../Projects/TinyWhoopPlayground/02_Journal/status/README.md),
-[отчёт P4](../Projects/TinyWhoopPlayground/02_Journal/stage-p4-folder-status.md)). Карточка
+[отчёт P4](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p4-folder-status.md)). Карточка
 [TinyWhoopPlayground](../01_Projects/TinyWhoopPlayground.md) по правилу [01_Projects](../01_Projects/README.md) («статус
 живёт только в карточке») держит свою копию «следующего этапа» и «последнего закрытого», по абзацу на линию. Это та же
 вторая копия, которую P4 убрал из `CLAUDE.md`: её правит каждое закрытие, и она отстаёт молча. Пример: в день P4

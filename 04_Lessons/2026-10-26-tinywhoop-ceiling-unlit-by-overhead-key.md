@@ -1,6 +1,6 @@
 ---
 date: 2026-10-26
-source: TinyWhoopPlayground, этап L06 «Оформление склада» (кандидат `stage-l06-rc`) — `TinyWhoopPlayground/Docs/02_Journal/stage-l06-warehouse-art.md`, находка 1
+source: TinyWhoopPlayground, этап L06 «Оформление склада» (кандидат `stage-l06-rc`) — `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l06-warehouse-art.md`, находка 1
 tags: [rendering]
 applies: проекты с закрытым интерьером и одним направленным «солнцем» сверху — офисный Mini Golf, любые комнаты, где камера видит потолок
 status: new

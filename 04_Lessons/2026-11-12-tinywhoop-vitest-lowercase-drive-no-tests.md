@@ -14,7 +14,7 @@ status: new
 одним различием: в той же оболочке `node -e "process.cwd()"` → `c:\Projects\…` даёт `no tests`, после `cd "C:/Projects/…"`
 → `C:\Projects\…` тот же файл — `35 passed`. Vitest печатает `RUN … C:/Projects/…` в обоих случаях, так что по его выводу
 путь одинаков. Вероятный механизм — модуль `vitest` загружается дважды (по пути с `c:` и с `C:`), и `afterEach` из
-setup-файла обращается к другому экземпляру раннера. Числа — [отчёт R10](../../TinyWhoopPlayground/Docs/02_Journal/stage-r10-final-race.md),
+setup-файла обращается к другому экземпляру раннера. Числа — [отчёт R10](../../TinyWhoopPlayground/Docs/02_Journal/race/stage-r10-final-race.md),
 «Исходное состояние и подготовка».
 
 **Почему важно другим.** Рабочая папка агента в VS Code на Windows может начинаться с `c:` (так её отдаёт расширение), а
@@ -35,10 +35,10 @@ setup-файла обращается к другому экземпляру р�
   ([отчёт Б-1](../Projects/Nature/02_Journal/stage-b1-player-browser.md), находка 4).
 - 2026-11-28, TinyWhoop, этап долга debt-58: нагрузочный прибор `test:load` (`spawnSync` vitest с `cwd` от `import.meta.url`)
   получил `c:\` из оболочки: 0 тестов в 3 прогонах полного набора, 31 мин замера впустую. Прибор теперь сам поднимает букву
-  диска в заглавную, `npm test` — нет ([отчёт debt-58](../Projects/TinyWhoopPlayground/02_Journal/stage-d58-pool-start.md),
+  диска в заглавную, `npm test` — нет ([отчёт debt-58](../Projects/TinyWhoopPlayground/02_Journal/debt/stage-d58-pool-start.md),
   находка 6).
 - 2026-12-12, TinyWhoop, этап долга D-128: боты и зонд из оболочки агента в `c:\…` упали на всех файлах с тем же сообщением
   (`Test Files  12 failed (12)` и `4 failed (4)`), после `cd "C:/…"` — зелёные. Прогоны `npx vitest run src/game …` из той же
   `c:\…` в тот же день прошли: сбой бывает не каждый раз, и прошлый зелёный прогон из `c:\` его не исключает
-  ([отчёт D-128](../Projects/TinyWhoopPlayground/02_Journal/stage-d128-spin-after-disarm.md), находка 9; D-203, второе
+  ([отчёт D-128](../Projects/TinyWhoopPlayground/02_Journal/debt/stage-d128-spin-after-disarm.md), находка 9; D-203, второе
   проявление).

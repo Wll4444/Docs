@@ -61,7 +61,7 @@ v2.1.277. Но по умолчанию (режим `claude-md-or-agents-md`) о�
   `compact`. Свежая метка после него доказала бы старт, а не перезагрузку. Сжатие своей сессии делается через
   `claude -p --input-format stream-json`: три сообщения в одном процессе.
 
-  [Отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-p5-agents-md.md), находки 1, 2 и 5. Пределы Codex и
+  [Отчёт](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p5-agents-md.md), находки 1, 2 и 5. Пределы Codex и
   Antigravity для такого файла — [урок 2026-12-08](2026-12-08-tinywhoop-codex-truncates-agents-md-silently.md).
 - 2026-12-10, TinyWhoopPlayground, этап `process-p8b`, Claude Code 2.1.337 — правило целиком, и **заглушка для общего
   файла не работает**. Пробы с метками, по первому запросу в транскрипте:

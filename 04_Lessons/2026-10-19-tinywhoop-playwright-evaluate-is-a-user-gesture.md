@@ -1,6 +1,6 @@
 ---
 date: 2026-10-19
-source: TinyWhoopPlayground, этап L01b (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-l01b-main-menu.md`, находка 1)
+source: TinyWhoopPlayground, этап L01b (отчёт `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l01b-main-menu.md`, находка 1)
 tags: [harness, playwright, audio, testing]
 applies: харнессы на Playwright, проверяющие всё, что зависит от активации пользователя — звук, полноэкранный режим, буфер обмена, pointer lock, всплывающие окна
 status: new

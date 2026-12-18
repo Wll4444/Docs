@@ -12,7 +12,7 @@ status: new
 (Gemini в Antigravity) тест был зелёным. Под Claude Code он красный по таймауту на чистом коде. Причина: Vitest 4 через
 `std-env` распознаёт агента по переменным окружения (`AI_AGENT`, `CLAUDECODE`, `CODEX_SANDBOX`, `CODEX_THREAD_ID`,
 `GEMINI_CLI`, `CURSOR_AGENT` и др.) и включает короткий отчёт `agent`, где нет строк файлов. Antigravity в списке нет.
-Подробности и проба — [ревью TE03, R1](../Projects/TinyWhoopPlayground/02_Journal/reviews/stage-te03-claude.md).
+Подробности и проба — [ревью TE03, R1](../Projects/TinyWhoopPlayground/02_Journal/editor/reviews/stage-te03-claude.md).
 
 **Почему важно другим.** Каждый проект здесь гоняют три разных агента: исполнитель, ревьюер и владелец линии. Тест,
 зависящий от окружения запуска, зелёный у того, кто его написал, и красный у ревьюера. Это красный набор без дефекта в

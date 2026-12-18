@@ -1,6 +1,6 @@
 ---
 date: 2026-12-13
-source: TinyWhoopPlayground, этап D-132 (коммиты 60a9e4d, 395528c, 1da7b16; тег debt-132), `TinyWhoopPlayground/Docs/02_Journal/stage-d132-throttle-knobs.md`
+source: TinyWhoopPlayground, этап D-132 (коммиты 60a9e4d, 395528c, 1da7b16; тег debt-132), `TinyWhoopPlayground/Docs/02_Journal/debt/stage-d132-throttle-knobs.md`
 tags: [process, playtest, testing, input]
 applies: проекты, где человек судит ощущение управления после правки механики (смеситель, рейты, кривые, отклик, камера)
 status: new

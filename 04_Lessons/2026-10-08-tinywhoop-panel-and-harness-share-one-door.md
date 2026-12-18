@@ -1,6 +1,6 @@
 ---
 date: 2026-10-08
-source: TinyWhoopPlayground, этап 4d (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-04d-tuning-panel.md`, мутации P1–P5)
+source: TinyWhoopPlayground, этап 4d (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-04d-tuning-panel.md`, мутации P1–P5)
 tags: [harness, tooling, testing, ui]
 applies: проекты с панелью живой настройки (`?debug=1`) и харнессом, которые меряют одну и ту же вещь — камеру, баланс, свет
 status: new

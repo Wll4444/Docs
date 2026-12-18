@@ -1,6 +1,6 @@
 ---
 date: 2026-10-08
-source: TinyWhoopPlayground, этап 4d, ревью Codex R1 (`TinyWhoopPlayground/Docs/02_Journal/reviews/stage-04d-codex.md`)
+source: TinyWhoopPlayground, этап 4d, ревью Codex R1 (`TinyWhoopPlayground/Docs/02_Journal/game/reviews/stage-04d-codex.md`)
 tags: [physics, tooling, ui, testing]
 applies: проекты с панелью живой настройки, где часть ручек применяется к телу только при размещении (масса, размеры, форма)
 status: new
@@ -26,4 +26,4 @@ status: new
 - 2026-10-08, TinyWhoopPlayground, этап 5, ревью Codex R1 — тот же класс с другой величиной: фильтр сглаживания камеры узнавал
   «новое тело» по поколению стора, а предохранитель двигает стор за шаг до размещения тела; фильтр, смонтированный после
   контроллера, принимал аварийную позу за новое тело (78° на площадке). Поколение теперь читается с тела — его пишет
-  размещение. `TinyWhoopPlayground/Docs/02_Journal/reviews/stage-05-codex.md`.
+  размещение. `TinyWhoopPlayground/Docs/02_Journal/game/reviews/stage-05-codex.md`.

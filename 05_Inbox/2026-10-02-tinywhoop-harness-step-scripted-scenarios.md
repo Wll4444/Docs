@@ -36,7 +36,7 @@ status: open
 в бюджет на медленном кадре.
 
 **После ревью этапа 3 (2026-10-07, чат TinyWhoopPlayground).** Ревью Codex
-([stage-03-codex.md](../Projects/TinyWhoopPlayground/02_Journal/reviews/stage-03-codex.md),
+([stage-03-codex.md](../Projects/TinyWhoopPlayground/02_Journal/game/reviews/stage-03-codex.md),
 «Гипотезы и ограничения», круг 1) сузило два утверждения выше; переносить вместе с ними:
 
 - `stepWorld` — шаг **без кадра**. Сценарий, который шагает мир сам и опрашивает пульт напрямую

@@ -1,6 +1,6 @@
 ---
 date: 2026-10-02
-source: TinyWhoopPlayground, этап 3 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-03-thrust-and-arming.md`)
+source: TinyWhoopPlayground, этап 3 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-03-thrust-and-arming.md`)
 tags: [physics, testing]
 applies: проекты на Rapier (`@react-three/rapier`, `rapier3d-compat`), где тело толкают рукой каждый шаг — тяга, ветер, магнит, течение, самодельное сопротивление
 status: new

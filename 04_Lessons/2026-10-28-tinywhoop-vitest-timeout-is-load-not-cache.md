@@ -1,6 +1,6 @@
 ---
 date: 2026-10-28
-source: TinyWhoopPlayground, этап долга D-56 (ветка `stage/d56-test-load`, RC `debt-56-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-d56-test-load.md`
+source: TinyWhoopPlayground, этап долга D-56 (ветка `stage/d56-test-load`, RC `debt-56-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/debt/stage-d56-test-load.md`
 tags: [testing, tooling, process]
 applies: проекты на vitest с тяжёлыми графами модулей (three, R3F, drei) и с `vi.resetModules()` + динамическим импортом в тестах; все, кто гоняет набор рядом со сборкой или браузером
 status: new

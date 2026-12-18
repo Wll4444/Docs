@@ -1,6 +1,6 @@
 ---
 date: 2026-10-07
-source: TinyWhoopPlayground, этап 4b (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-04b-rates-and-controller.md`, находка 1)
+source: TinyWhoopPlayground, этап 4b (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-04b-rates-and-controller.md`, находка 1)
 tags: [physics, testing]
 applies: проекты, где регулятор (PID, пружина, следящий камеру контроллер, автопилот) работает на шаге физики
 status: new

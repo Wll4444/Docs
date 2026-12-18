@@ -1,6 +1,6 @@
 ---
 date: 2026-10-07
-source: TinyWhoopPlayground, этап 4a (отчёт TinyWhoopPlayground/Docs/02_Journal/stage-04a-fpv-camera.md)
+source: TinyWhoopPlayground, этап 4a (отчёт TinyWhoopPlayground/Docs/02_Journal/game/stage-04a-fpv-camera.md)
 tags: [rendering, harness, testing]
 applies: проекты на R3F, где камер больше одной или появится вторая (FPV, кат-сцена, вид от первого лица)
 status: new

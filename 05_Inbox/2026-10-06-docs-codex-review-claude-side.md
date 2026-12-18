@@ -103,7 +103,7 @@ those the owner has decided») теперь оставит такие P3 без 
    не добавить**; кандидат, проверенный в двух проектах, — строка `npm run preview`
    (Nature, строка 40). Что убрано — назвать в отчёте.
 3. **Имена.** Теги Nature — `stage-04b`, `stage-p5`, поэтому `NN` протокола здесь — хвост
-   тега: тег кандидата `stage-05-rc`, файл `Docs/02_Journal/reviews/stage-05-codex.md`.
+   тега: тег кандидата `stage-05-rc`, файл `Docs/02_Journal/game/reviews/stage-05-codex.md`.
    Записать в строке `CLAUDE.md` или в `nature-rules.md`, чтобы Codex и Claude назвали одно.
 4. **`/new-prototype` Nature** (`.claude/commands/new-prototype.md`) — та же правка, что в
    Template: копия переписывает свой `AGENTS.md` и удаляет `reviews/`.

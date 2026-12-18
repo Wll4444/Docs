@@ -1,6 +1,6 @@
 ---
 date: 2026-10-08
-source: TinyWhoopPlayground, этап 4d (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-04d-tuning-panel.md`, мутация P7)
+source: TinyWhoopPlayground, этап 4d (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-04d-tuning-panel.md`, мутация P7)
 tags: [physics, testing]
 applies: проекты на Rapier (`@react-three/rapier`, `rapier3d-compat`), где массу тела меняют при каждом новом размещении — снаряд другого веса, подбор массы панелью, груз
 status: new

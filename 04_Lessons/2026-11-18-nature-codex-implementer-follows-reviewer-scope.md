@@ -32,15 +32,15 @@ status: new
 ## Подтверждения
 
 - 2026-11-26, TinyWhoopPlayground, этап TE01 плана конструктора трасс
-  ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-te01-track-edit.md), итоговая оценка Claude —
-  [«Итог»](../Projects/TinyWhoopPlayground/02_Journal/reviews/stage-te01-claude.md)). Подтвердился способ из «Как
+  ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/editor/stage-te01-track-edit.md), итоговая оценка Claude —
+  [«Итог»](../Projects/TinyWhoopPlayground/02_Journal/editor/reviews/stage-te01-claude.md)). Подтвердился способ из «Как
   применить», а не сам дефект. Исполнитель Gemini получил всё, что там названо: роль в общем и проектном `AGENTS.md`,
   отдельный порядок работы и поручение с ролью и словами «закрыть: да». Он закрыл этап полностью, без захода Claude:
   отчёт, долги, план, статус, тег, слияние и урок. Перекрёстное ревью двумя другими моделями нашло разное. Claude за два
   круга до кандидата нашёл слабые доказательства. Codex уже после одобрения Claude нашёл три P2 в поведении кода на краях
   контракта.
 - 2026-12-10, TinyWhoopPlayground, процессный этап P8a
-  ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-p8a-role-contracts.md), находка 1). Проба «до» в side: Codex
+  ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p8a-role-contracts.md), находка 1). Проба «до» в side: Codex
   по поручению «ты исполнитель» сам назвал обязанности закрытия — дефект больше не воспроизводится. Его держали три
   заплатки на имени агента (корневой `AGENTS.md`, `AGENTS.md` TinyWhoop, `AGENTS.md` Nature). Они заменены контрактами
   ролей [`00_Reference/roles/`](../00_Reference/roles/): первая строка `implementer.md` — «поручение исполнителя сильнее

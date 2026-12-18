@@ -1,6 +1,6 @@
 ---
 date: 2026-10-08
-source: TinyWhoopPlayground, этап 5 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-05-frame-cost-and-smoothing.md`, находка 1; долг D-01)
+source: TinyWhoopPlayground, этап 5 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-05-frame-cost-and-smoothing.md`, находка 1; долг D-01)
 tags: [performance, rendering, harness]
 applies: проекты с постобработкой, унаследованной из шаблона или другой сцены (AO, блум, MSAA композера, виньетка)
 status: new

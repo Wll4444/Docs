@@ -1,6 +1,6 @@
 ---
 date: 2026-10-08
-source: TinyWhoopPlayground, этап 4d (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-04d-tuning-panel.md`, находка 6)
+source: TinyWhoopPlayground, этап 4d (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-04d-tuning-panel.md`, находка 6)
 tags: [harness, testing, tooling]
 applies: проекты с `scripts/mutate.mjs` и харнессом, который переиспользует запущенный dev-сервер Vite (`npm run shot` на :5173) — Template и все его наследники
 status: new
@@ -30,11 +30,11 @@ leva под `?e2e=1&debug=1`, горизонт на −212.49 px, «0 flights co
   добавлявшая энергию, повесила свою проверку на 25 минут ([урок](2026-12-12-tinywhoop-energy-adding-mutation-hangs-physics-test.md)).
   Посреди прогона владелец поднял сервер для облёта, Vite отдал поломку, и 4 минуты облёта (11 вылетов) летали мутанта, а не
   правило. Строки вынесены из журнала, повтор прогона шёл с опросом портов перед каждой поломкой. Сервер надо проверять и во
-  время прогона, а не только на старте ([отчёт D-128](../Projects/TinyWhoopPlayground/02_Journal/stage-d128-spin-after-disarm.md),
+  время прогона, а не только на старте ([отчёт D-128](../Projects/TinyWhoopPlayground/02_Journal/debt/stage-d128-spin-after-disarm.md),
   находка 6; долг D-133).
 - 2026-12-17, TinyWhoop, этап GH01: тот же класс без мутаций — правки самого агента. `node scripts/shot.mjs --table=quick
   --check` поднял dev-сервер из копии gh, а агент в это время правил `src/config/race.ts`, `src/game/` и `src/dev/route.ts`:
   HMR перезагружал страницу посреди строк, `wall-4k3` и `turtle-4k3` упали без замера («the page did not say which world it
   built», таймаут скриншота). Повтор на чистом `develop` без правок — 27 из 27. Пока харнесс снимает из копии, не править
   модули, которые грузит страница; файл вне её графа (тест, справочник) — можно, страница его не видит
-  ([отчёт GH01](../Projects/TinyWhoopPlayground/02_Journal/stage-gh01-track-line.md), находка 6).
+  ([отчёт GH01](../Projects/TinyWhoopPlayground/02_Journal/ghost/stage-gh01-track-line.md), находка 6).

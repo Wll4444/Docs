@@ -1,6 +1,6 @@
 ---
 date: 2026-11-24
-source: TinyWhoopPlayground, этап PG06a «Граница мира» (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-pg06a-world-edge.md`, мутация E2 `scripts/mutations/stagePG06a.mjs`)
+source: TinyWhoopPlayground, этап PG06a «Граница мира» (отчёт `TinyWhoopPlayground/Docs/02_Journal/playground/stage-pg06a-world-edge.md`, мутация E2 `scripts/mutations/stagePG06a.mjs`)
 tags: [physics, testing]
 applies: проекты на Rapier, где тело останавливают рукой силой или скоростью — мягкая граница мира, «невидимая подушка», ограничитель хода, магнит-держатель, лифт, остановка у цели
 status: new
@@ -30,7 +30,7 @@ status: new
 - Судить такой ограничитель только в настоящем движке; модель точки годится для арифметики, не для приговора.
 
 ## Подтверждения
-- 2026-11-24, TinyWhoopPlayground, ревью Codex этапа PG06a, круг 1 (`TinyWhoopPlayground/Docs/02_Journal/reviews/stage-pg06a-codex.md`, тег `stage-pg06a-rc2`), R2 и R5 — **обратная сторона и толщина.** Тормоз, который гасил весь толчок
+- 2026-11-24, TinyWhoopPlayground, ревью Codex этапа PG06a, круг 1 (`TinyWhoopPlayground/Docs/02_Journal/playground/reviews/stage-pg06a-codex.md`, тег `stage-pg06a-rc2`), R2 и R5 — **обратная сторона и толщина.** Тормоз, который гасил весь толчок
   наружу у тела с любой скоростью наружу, застывал: из висения в зоне дрон с полным газом наружу стоял 10 с (остаток
   скорости 26 мкм/с). Гасить толчок всегда — только на самой границе; внутри зоны пропускать его, пока тело ещё успевает
   остановиться у границы (скорость не выше √(2·P·s) — тормоз так же силён, как толчок). И зона тоньше шага пути на

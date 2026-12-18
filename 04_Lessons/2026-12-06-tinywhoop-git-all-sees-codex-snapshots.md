@@ -13,7 +13,7 @@ status: new
 рабочего дерева, которые Codex сохраняет за ходами своего ревью. С `git rev-list --all` черновик файла в таком
 снимке засчитался бы как запись в истории. Скрипт читает историю от `--branches --tags --remotes` и HEAD каждой копии,
 а живая проба кладёт снимок в `refs/codex/snapshots/` и проверяет, что вердикт не изменился (поломка «история из
-`--all`» её валит). Подробности — [отчёт P4](../Projects/TinyWhoopPlayground/02_Journal/stage-p4-folder-status.md),
+`--all`» её валит). Подробности — [отчёт P4](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p4-folder-status.md),
 находка 2.
 
 **Почему важно другим.** «Все ветки» по привычке пишут как `--all`. В этих проектах Codex ревьюит в отдельных копиях

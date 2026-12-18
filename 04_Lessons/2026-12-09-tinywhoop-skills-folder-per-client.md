@@ -13,7 +13,7 @@ status: new
 (клон хранилища, по сессии на клиента) показали: Codex и Antigravity видят только `.agents/skills/`, Claude Code —
 только `.claude/skills/`. Источник сделан один — `.agents/skills/`; у Claude — копия, порождённая скриптом, а тест в
 `npm test` сверяет её с источником байт в байт. Ссылки отвергнуты: на Windows `core.symlinks=false`, а junction git не
-хранит. [Отчёт P6](../../TinyWhoopPlayground/Docs/02_Journal/stage-p6-shared-skills.md), находки 1–5;
+хранит. [Отчёт P6](../../TinyWhoopPlayground/Docs/02_Journal/process/stage-p6-shared-skills.md), находки 1–5;
 [план](../../TinyWhoopPlayground/Docs/01_Specs/process_p6_shared_skills.md).
 
 **Почему важно другим.** Скил, положенный в папку одного клиента, у остальных агентов молча не существует. Им остаётся
@@ -35,7 +35,7 @@ status: new
   ломает его молча, и клиент выбрасывает скил из списка.
 - Проверка доставки — пробой с метками (свежая метка в описании и в теле) в каждом клиенте. Судья пробы опирается на
   то, что пишет сам клиент: вид сообщения, ход, статус чтения. Текст журнала мог написать кто угодно в чате —
-  ревью Codex P6, два круга ([файл ревью](../../TinyWhoopPlayground/Docs/02_Journal/reviews/process-p6-codex.md), R3).
+  ревью Codex P6, два круга ([файл ревью](../../TinyWhoopPlayground/Docs/02_Journal/process/reviews/process-p6-codex.md), R3).
 - Личная команда или скил с тем же именем перекрывает проектный или подменяет его, пока проектного нет. Проверять имя
   по списку скилов сессии.
 

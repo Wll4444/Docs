@@ -1,6 +1,6 @@
 ---
 date: 2026-10-14
-source: TinyWhoopPlayground, этап 7 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-07-motor-sound.md`, мутация P1)
+source: TinyWhoopPlayground, этап 7 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-07-motor-sound.md`, мутация P1)
 tags: [testing, harness, audio]
 applies: любые проверки, где ожидаемое значение «выводится» в коде проверки
 status: new
@@ -24,7 +24,7 @@ status: new
 
 ## Подтверждения
 
-- 2026-11-11, TinyWhoopPlayground, этап R09 (`Docs/02_Journal/stage-r09-warehouse-tracks.md`, мутация Y1) — тот же класс без
+- 2026-11-11, TinyWhoopPlayground, этап R09 (`Docs/02_Journal/race/stage-r09-warehouse-tracks.md`, мутация Y1) — тот же класс без
   функции: самопроверка «минута пролетела ворота трассы» брала список ожидаемых ворот из той линии, что отдана пилоту. Подмена
   линии на чужой маршрут прошла зелёной — список ворот подменился вместе с полётом. Ожидаемое теперь строится из данных трассы
   заново, и мутация краснеет.

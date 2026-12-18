@@ -11,7 +11,7 @@ status: new
 **Что было.** TinyWhoop перенёс четыре раздела правил кода из CLAUDE.md (R3F, физика, звук, состояние; ~3,2 тыс.
 символов) в `.claude/rules/*.md` с `paths:`. Каждую загрузку записывал хук `InstructionsLoaded`. Проверка — 12
 сценариев headless-сессиями (`claude -p`), ответ — строка лога, а не впечатление
-([отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-p2-rules-by-path.md), таблица «Живая проверка»):
+([отчёт](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p2-rules-by-path.md), таблица «Живая проверка»):
 
 - правило загрузилось при каждом Read, Write, Edit и `cat` нужного файла, в том числе в субагенте;
 - в сессии только с документами не загрузилось ни разу;
@@ -62,5 +62,5 @@ status: new
 
   TinyWhoop снял `.claude/rules/`: правила стали разделами общего `AGENTS.md`, который Claude получает импортом
   `@AGENTS.md` целиком при старте и после каждого сжатия. Цена — весь файл в каждом эпизоде
-  ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-p5-agents-md.md), находки 1 и 5). Хук `InstructionsLoaded`
+  ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p5-agents-md.md), находки 1 и 5). Хук `InstructionsLoaded`
   остался прибором. Вывод для других: правило, которое нужно **до** правки, по путям не грузить.

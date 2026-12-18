@@ -1,6 +1,6 @@
 ---
 date: 2026-10-02
-source: TinyWhoopPlayground, этап 3 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-03-thrust-and-arming.md`, `config/arming.ts`)
+source: TinyWhoopPlayground, этап 3 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-03-thrust-and-arming.md`, `config/arming.ts`)
 tags: [physics, testing]
 applies: проекты на Rapier с быстрым телом и стенами — дротик, мяч, дрон, снаряд; всё, что страхуется «предохранителем» или толстой стеной
 status: new

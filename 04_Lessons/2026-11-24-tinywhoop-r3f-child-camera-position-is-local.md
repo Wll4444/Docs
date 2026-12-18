@@ -1,6 +1,6 @@
 ---
 date: 2026-11-24
-source: TinyWhoopPlayground, этап PG06a «Граница мира» (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-pg06a-world-edge.md`, мутация H1 `scripts/mutations/stagePG06a.mjs`)
+source: TinyWhoopPlayground, этап PG06a «Граница мира» (отчёт `TinyWhoopPlayground/Docs/02_Journal/playground/stage-pg06a-world-edge.md`, мутация H1 `scripts/mutations/stagePG06a.mjs`)
 tags: [rendering, testing]
 applies: проекты на React Three Fiber, где камера вложена в тело или группу (FPV, камера в машине, оружие у глаз) и что-то в сцене зависит от места камеры
 status: new

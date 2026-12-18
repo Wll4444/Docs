@@ -8,7 +8,7 @@ status: new
 
 # `server.fs.deny` в плагине Vite заменяет встроенный список запретов целиком
 
-**Что было.** При закрытии файловой раздачи черновиков по LAN через хук `config()` плагина Vite 8 (`server.fs.deny`) обнаружилось, что `resolveServerOptions` (`mergeWithDefaultsRecursively`) **заменяет** массивы вместо слияния ([отчёт TE02](../../TinyWhoopPlayground/Docs/02_Journal/stage-te02-track-save.md), находка 7). Возврат `server: { fs: { deny: ['**/drafts/**'] } }` без встроенных правил Vite стирает защиту по умолчанию для `.env`, `.env.*`, `*.{crt,pem,...}`, `.npmrc`, `.yarnrc.yml` и `**/.git/**`.
+**Что было.** При закрытии файловой раздачи черновиков по LAN через хук `config()` плагина Vite 8 (`server.fs.deny`) обнаружилось, что `resolveServerOptions` (`mergeWithDefaultsRecursively`) **заменяет** массивы вместо слияния ([отчёт TE02](../../TinyWhoopPlayground/Docs/02_Journal/editor/stage-te02-track-save.md), находка 7). Возврат `server: { fs: { deny: ['**/drafts/**'] } }` без встроенных правил Vite стирает защиту по умолчанию для `.env`, `.env.*`, `*.{crt,pem,...}`, `.npmrc`, `.yarnrc.yml` и `**/.git/**`.
 
 **Почему важно другим.** При включённом `server.host: true` плагин, который «добавляет» один путь в `server.fs.deny`, чтобы скрыть рабочие файлы от локальной сети, молча открывает по LAN `.env` и `.git`.
 

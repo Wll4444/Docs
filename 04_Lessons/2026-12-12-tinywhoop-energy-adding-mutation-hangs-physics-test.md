@@ -1,6 +1,6 @@
 ---
 date: 2026-12-12
-source: TinyWhoopPlayground, этап долга D-128 «Закрутка после дизарма» (остановка на разгоне — коммит 4501b98; тег debt-128; отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-d128-spin-after-disarm.md`, находки 6 и 7)
+source: TinyWhoopPlayground, этап долга D-128 «Закрутка после дизарма» (остановка на разгоне — коммит 4501b98; тег debt-128; отчёт `TinyWhoopPlayground/Docs/02_Journal/debt/stage-d128-spin-after-disarm.md`, находки 6 и 7)
 tags: [physics, testing, tooling]
 applies: проекты с физикой в тестах (Rapier или свой интегратор) и прогоном поломок, где поломка может перевернуть знак затухания — трения, сопротивления, демпфера
 status: new
@@ -15,7 +15,7 @@ status: new
 dev-сервер, поднятый посреди прогона, отдал её человеку на облёт
 ([урок 2026-10-08](2026-10-08-tinywhoop-mutation-run-poisons-running-dev-server.md)). С остановкой на разгоне (угловая
 скорость выше предела, не число или сработал предохранитель — тест красный) та же поломка красна за секунды. Числа —
-[отчёт D-128](../Projects/TinyWhoopPlayground/02_Journal/stage-d128-spin-after-disarm.md), находки 6 и 7.
+[отчёт D-128](../Projects/TinyWhoopPlayground/02_Journal/debt/stage-d128-spin-after-disarm.md), находки 6 и 7.
 
 **Почему важно другим.** Перевёрнутый знак затухания — самая обычная поломка физического правила, и именно её тест должен
 ловить. Тест с пределом шагов выглядит защищённым от зависания, но цена шага зависит от состояния тела: разгон превращает

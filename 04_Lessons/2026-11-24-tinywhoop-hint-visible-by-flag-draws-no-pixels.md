@@ -1,6 +1,6 @@
 ---
 date: 2026-11-24
-source: TinyWhoopPlayground, этап PG06a «Граница мира», ревью Codex, круг 1, R3 (`TinyWhoopPlayground/Docs/02_Journal/reviews/stage-pg06a-codex.md`, тег `stage-pg06a-rc2`)
+source: TinyWhoopPlayground, этап PG06a «Граница мира», ревью Codex, круг 1, R3 (`TinyWhoopPlayground/Docs/02_Journal/playground/reviews/stage-pg06a-codex.md`, тег `stage-pg06a-rc2`)
 tags: [rendering, harness, testing]
 applies: проекты с подсказкой в мире (сетка, забор, контур, маркер), которая появляется у камеры, особенно с широким углом кадра
 status: new
@@ -29,4 +29,4 @@ status: new
 
 ## Подтверждения
 
-- 2026-12-04, TinyWhoopPlayground, этап TE04 «Вид сверху» (`stage-te04`, [отчёт](../../TinyWhoopPlayground/Docs/02_Journal/stage-te04-top-view.md), [ревью Claude](../../TinyWhoopPlayground/Docs/02_Journal/reviews/stage-te04-claude.md), R11 и R13): проверка видимости 3D-объектов в ортографическом виде сверху и орбите по `mesh.visible === true` и габаритной рамке проходила на всех 33 объектах, тогда как пиксельный дифф с выключением этих мешей показал `0 px` у двух проёмов под настилом/за стеллажом в обоих ракурсах (критерий 4 уточнён владельцем, добавлен явный список закрытых объектов и положительный контроль на остальных объектах тех же кадров).
+- 2026-12-04, TinyWhoopPlayground, этап TE04 «Вид сверху» (`stage-te04`, [отчёт](../../TinyWhoopPlayground/Docs/02_Journal/editor/stage-te04-top-view.md), [ревью Claude](../../TinyWhoopPlayground/Docs/02_Journal/editor/reviews/stage-te04-claude.md), R11 и R13): проверка видимости 3D-объектов в ортографическом виде сверху и орбите по `mesh.visible === true` и габаритной рамке проходила на всех 33 объектах, тогда как пиксельный дифф с выключением этих мешей показал `0 px` у двух проёмов под настилом/за стеллажом в обоих ракурсах (критерий 4 уточнён владельцем, добавлен явный список закрытых объектов и положительный контроль на остальных объектах тех же кадров).

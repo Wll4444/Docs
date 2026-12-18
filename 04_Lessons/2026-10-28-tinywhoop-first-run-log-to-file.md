@@ -1,6 +1,6 @@
 ---
 date: 2026-10-28
-source: TinyWhoopPlayground, этап L08 (первый прогон тестов до правок; долг D-56), отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-l08-final-flight.md`
+source: TinyWhoopPlayground, этап L08 (первый прогон тестов до правок; долг D-56), отчёт `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l08-final-flight.md`
 tags: [testing, process, tooling]
 applies: проекты, которые ведут реестр долга со счётом проявлений (правило «третье проявление — цель этапа») и гоняют наборы с редкими падениями
 status: new
@@ -25,7 +25,7 @@ status: new
 
 ## Подтверждения
 
-- 2026-10-28, TinyWhoopPlayground, этап D-56 (`TinyWhoopPlayground/Docs/02_Journal/stage-d56-test-load.md`) — правило
+- 2026-10-28, TinyWhoopPlayground, этап D-56 (`TinyWhoopPlayground/Docs/02_Journal/debt/stage-d56-test-load.md`) — правило
   подтвердилось. Прибор нагрузки пишет лог и JSON каждого прогона в файл, и только из файла видно, какие файлы пул vitest не
   запустил. Поправка к «Почему важно другим»: причина редкого падения в этом случае — не холодные кэши, а нагрузка CPU
   (повтор зелёный, потому что нагрузка ушла), см. [урок D-56](2026-10-28-tinywhoop-vitest-timeout-is-load-not-cache.md).

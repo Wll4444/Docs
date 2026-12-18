@@ -1,6 +1,6 @@
 ---
 date: 2026-11-11
-source: TinyWhoopPlayground, этап R09 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-r09-warehouse-tracks.md`, «Находки»)
+source: TinyWhoopPlayground, этап R09 (отчёт `TinyWhoopPlayground/Docs/02_Journal/race/stage-r09-warehouse-tracks.md`, «Находки»)
 tags: [testing, physics, performance]
 applies: любые сравнения «объект против контрольного» по перебору условий, когда перебор хочется сократить ради времени
 status: new

@@ -1,6 +1,6 @@
 ---
 date: 2026-10-19
-from: TinyWhoopPlayground, этап L01b (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-l01b-main-menu.md`, находка 4)
+from: TinyWhoopPlayground, этап L01b (отчёт `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l01b-main-menu.md`, находка 4)
 kind: code
 status: open
 ---

@@ -1,6 +1,6 @@
 ---
 date: 2026-10-15
-source: TinyWhoopPlayground, этап D-23 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-d23-world-history.md`, `src/dev/drop.ts`, `src/components/droneWorld.rapier.test.ts`)
+source: TinyWhoopPlayground, этап D-23 (отчёт `TinyWhoopPlayground/Docs/02_Journal/debt/stage-d23-world-history.md`, `src/dev/drop.ts`, `src/components/droneWorld.rapier.test.ts`)
 tags: [physics, testing, harness]
 applies: проекты на Rapier, где тест в Node или запись калибровки сверяет исход контакта (падение, бросок, удар) до цифры
 status: new
@@ -31,4 +31,4 @@ status: new
 - 2026-12-11, TinyWhoopPlayground, этап D-129 — сетка из 27 бросков к краю площадки, прогнанная подряд в одном мире, дала
   другие исходы, чем каждый бросок в своём мире (черепахой — «по 11» против 7 и 9; случай ревью — 0.84 мм против 0.31 мм).
   Отчёт этапа успел сослаться на число общего мира; ревью Codex не повторило его. В зонде теперь свой мир на старт —
-  [отчёт D-129](../Projects/TinyWhoopPlayground/02_Journal/stage-d129-mixer-share.md), находка 3 (5).
+  [отчёт D-129](../Projects/TinyWhoopPlayground/02_Journal/debt/stage-d129-mixer-share.md), находка 3 (5).

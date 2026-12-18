@@ -1,6 +1,6 @@
 ---
 date: 2026-10-26
-source: TinyWhoopPlayground, этап L06, ревью Codex R1 (scope `0f7401e..2b8681b`) — `TinyWhoopPlayground/Docs/02_Journal/reviews/stage-l06-codex.md`; исправление — `TinyWhoopPlayground/Docs/02_Journal/stage-l06-warehouse-art.md`, «Исправления ревью Codex»
+source: TinyWhoopPlayground, этап L06, ревью Codex R1 (scope `0f7401e..2b8681b`) — `TinyWhoopPlayground/Docs/02_Journal/levels/reviews/stage-l06-codex.md`; исправление — `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l06-warehouse-art.md`, «Исправления ревью Codex»
 tags: [rendering, testing, process]
 applies: проекты с несколькими уровнями или сценами на общем рендерере — лунки Golf и Mini Golf, биомы Nature, любая «лаборатория» рядом с оформляемым уровнем
 status: new

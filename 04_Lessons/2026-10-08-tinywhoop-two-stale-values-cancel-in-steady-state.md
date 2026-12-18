@@ -1,6 +1,6 @@
 ---
 date: 2026-10-08
-source: TinyWhoopPlayground, этап 5 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-05-frame-cost-and-smoothing.md`, находка 3; мутация L1)
+source: TinyWhoopPlayground, этап 5 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-05-frame-cost-and-smoothing.md`, находка 3; мутация L1)
 tags: [testing, rendering, process]
 applies: проекты, которые проверяют порядок обновлений в кадре (камера за телом, фильтры, интерполяция) по установившемуся режиму
 status: new

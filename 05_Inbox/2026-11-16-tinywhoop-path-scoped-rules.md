@@ -9,7 +9,7 @@ status: open
 
 **Почему.** TinyWhoop перенёс правила R3F, физики, звука и состояния из CLAUDE.md в `.claude/rules/*.md` с `paths:`
 и замерил загрузку хуком `InstructionsLoaded`
-([отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-p2-rules-by-path.md),
+([отчёт](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p2-rules-by-path.md),
 [урок](../04_Lessons/2026-11-16-tinywhoop-path-rules-measured-by-hook.md)). Числа:
 
 - CLAUDE.md, который загружается: 14 531 → 12 212 символов (−16 %) в каждой сессии без `src/`;
@@ -39,7 +39,7 @@ status: open
 вести себя не так, как в редакторе.
 
 *2026-12-08, TinyWhoopPlayground, `process-p5`:* сам TinyWhoop правила по путям снял, они стали разделами общего
-`AGENTS.md` ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-p5-agents-md.md)). В настоящих сессиях правило
+`AGENTS.md` ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p5-agents-md.md)). В настоящих сессиях правило
 часто приходило после первой правки и терялось после `/compact`
 ([урок](../04_Lessons/2026-11-16-tinywhoop-path-rules-measured-by-hook.md), «Подтверждения»).
 

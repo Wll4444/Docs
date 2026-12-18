@@ -1,6 +1,6 @@
 ---
 date: 2026-10-25
-source: TinyWhoopPlayground, этап L05 (кандидат `stage-l05-rc`, коммит `d5ca25f`), ревью Claude R1 — `TinyWhoopPlayground/Docs/02_Journal/reviews/stage-l05-claude.md`
+source: TinyWhoopPlayground, этап L05 (кандидат `stage-l05-rc`, коммит `d5ca25f`), ревью Claude R1 — `TinyWhoopPlayground/Docs/02_Journal/levels/reviews/stage-l05-claude.md`
 tags: [rendering, assets, blender, testing]
 applies: проекты с процедурными мешами или экспортом из Blender, где рисунок (прорези, болты, полосы) режет грань на ячейки вместо слоя поверх; особенно без MSAA
 status: new
@@ -37,4 +37,4 @@ status: new
   внутри чужого ребра среди всех треугольников меша (включая перпендикулярные грани на рёбрах детали), допуск float32.
   Экспорт острова прежней разбивкой — 320 стыков на стойку, тест красный, а девять прочих проверок того же GLB
   (границы, покрытие, цвета, рисунок) зелёные; растровый зонд на нём же — 1062 прокола. Теперь это обычный тест,
-  растр остаётся вторым свидетелем. Отчёт — `TinyWhoopPlayground/Docs/02_Journal/stage-l06-warehouse-art.md`.
+  растр остаётся вторым свидетелем. Отчёт — `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l06-warehouse-art.md`.

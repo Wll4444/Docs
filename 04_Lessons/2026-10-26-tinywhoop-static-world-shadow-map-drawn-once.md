@@ -13,7 +13,7 @@ status: new
 картой, нарисованной один раз (`light.shadow.autoUpdate = false`, `needsUpdate` по запросу), стоил столько же, сколько без теней
 вовсе: платили за отрисовку карты, не за её чтение. Кадры совпали до пикселя. Числа —
 [performance.md TinyWhoop, «Бюджет кадра на оформленном складе»](../../TinyWhoopPlayground/Docs/06_Reference/performance.md);
-[отчёт L07](../../TinyWhoopPlayground/Docs/02_Journal/stage-l07-frame-budget.md).
+[отчёт L07](../../TinyWhoopPlayground/Docs/02_Journal/levels/stage-l07-frame-budget.md).
 
 **Почему важно другим.** Тень — обычно первый кандидат на вырез, когда кадр не влезает. Если отбрасывающие неподвижны, вырезать не
 нужно: почти вся цена — повторная отрисовка того же, что уже нарисовано. Но хранимая карта ломается молча, и картинка при этом

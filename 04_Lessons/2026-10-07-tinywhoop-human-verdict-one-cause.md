@@ -1,6 +1,6 @@
 ---
 date: 2026-10-07
-source: TinyWhoopPlayground, ревью мастер-плана Codex после этапа 3 (HEAD b9db480), `TinyWhoopPlayground/Docs/02_Journal/reviews/plan-codex.md`
+source: TinyWhoopPlayground, ревью мастер-плана Codex после этапа 3 (HEAD b9db480), `TinyWhoopPlayground/Docs/02_Journal/game/reviews/plan-codex.md`
 tags: [process, testing, input]
 applies: проекты, где человек судит ощущение управления и по его словам что-то подбирают (рейты, кривые, отклик, камера)
 status: new
@@ -33,4 +33,4 @@ FPV-камеру — на этап 5. До этого человек летал 
 - 2026-10-08, TinyWhoopPlayground, этап 4c — раздельный вопрос сработал: об управлении («очень реалистично») и о камере
   («защиты слишком большие») человек сказал отдельно. И снова вердикт с двумя причинами: «пол липкий» — это упругость
   контакта 0 или отсутствие ground effect; план разделяет их порядком (сначала материал, потом поток).
-  `TinyWhoopPlayground/Docs/02_Journal/stage-04c-first-human-flight.md`.
+  `TinyWhoopPlayground/Docs/02_Journal/game/stage-04c-first-human-flight.md`.

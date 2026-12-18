@@ -1,6 +1,6 @@
 ---
 date: 2026-11-09
-source: TinyWhoop Playground, этап R07 «Финиш» (коммит ca548af, тег stage-r07-rc; отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-r07-finish.md`)
+source: TinyWhoop Playground, этап R07 «Финиш» (коммит ca548af, тег stage-r07-rc; отчёт `TinyWhoopPlayground/Docs/02_Journal/race/stage-r07-finish.md`)
 tags: [physics, testing, process]
 applies: проекты, где событие игры (финиш, гол, конец раунда) должно остановить тело или объект, а у объекта есть свой автомат состояний (арм, полёт, бросок)
 status: new

@@ -1,6 +1,6 @@
 ---
 date: 2026-10-12
-source: TinyWhoopPlayground, этап 6 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-06-impacts-and-turtle.md`, `config/contact.ts`)
+source: TinyWhoopPlayground, этап 6 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-06-impacts-and-turtle.md`, `config/contact.ts`)
 tags: [physics, testing]
 applies: проекты на Rapier, где тело должно отскакивать (мяч, дротик, дрон) и при этом быстро бьётся о стены
 status: new

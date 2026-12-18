@@ -1,6 +1,6 @@
 ---
 date: 2026-10-02
-source: TinyWhoopPlayground, этап 2 (тег stage-02), мутация M7 в `scripts/mutations/stage02.mjs`, отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-02-radio-input.md`
+source: TinyWhoopPlayground, этап 2 (тег stage-02), мутация M7 в `scripts/mutations/stage02.mjs`, отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-02-radio-input.md`
 tags: [testing, harness]
 applies: все проекты, которые меряют проверку мутацией (`scripts/mutate.mjs` из Template)
 status: new

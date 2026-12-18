@@ -43,14 +43,14 @@ status: confirmed
 
 ## Подтверждения
 
-- 2026-10-29, TinyWhoopPlayground, этап L09 ([отчёт](../../TinyWhoopPlayground/Docs/02_Journal/stage-l09-process-doc.md),
+- 2026-10-29, TinyWhoopPlayground, этап L09 ([отчёт](../../TinyWhoopPlayground/Docs/02_Journal/levels/stage-l09-process-doc.md),
   находка 2): `npm run loading -- --preview` из PowerShell прошёл «6/6» с кодом 0 на dev вместо production — выдало только
   слово `(dev)` в строке итога; `npm run lint -- --version` вывел версию npm — флаг, известный npm, забирается молча, без
   `Unknown cli config`. Прямой `node scripts/loading.mjs --preview` — `(production)`. Ранее там же — ревью Codex L01b (`shot`).
 - 2026-11-17, Nature, ревью Б-1 ([файл](../Projects/Nature/02_Journal/reviews/stage-b1-codex.md)): `npm run shot --
   --no-autoplay` из PowerShell прогнал обычный `idle`. Codex не засчитал прогон и запустил режимы через `node scripts/shot.mjs`.
   Второе проявление в Nature; там это теперь долг D-26: прибор должен сам отказываться, когда npm забрал его флаг.
-- 2026-11-26, TinyWhoopPlayground, ревью Codex D-97, R1 ([отчёт](../../TinyWhoopPlayground/Docs/02_Journal/stage-d97-pixel-identity.md),
+- 2026-11-26, TinyWhoopPlayground, ревью Codex D-97, R1 ([отчёт](../../TinyWhoopPlayground/Docs/02_Journal/debt/stage-d97-pixel-identity.md),
   «Ревью Codex»): `npm run pixels -- --against=<база>` из PowerShell снял набор без сравнения с базой и вышел с кодом 0 — команда
   приёмки «до пикселя» прошла без единого сравнения. **Отказ прибора проверен:** npm кладёт съеденный флаг в окружение скрипта как
   `npm_config_<флаг>`; драйвер, который видит его там и не видит в своих аргументах, выходит с кодом 2 и называет прямую команду
@@ -63,7 +63,7 @@ status: confirmed
   `--browser=x` приходит как `true`. Значит, к отказу нужно второе правило: **имя флага драйвера — не ключ npm** (сверка с
   `npm config ls -l --json`). Обходы, если команду набирает человек: `npm run x '--' --флаг` (в кавычках) и `npm.cmd` флаги
   передают, `--%` — нет.
-- 2026-11-26, TinyWhoopPlayground, этап долга D-62 ([отчёт](../../TinyWhoopPlayground/Docs/02_Journal/stage-d62-flag-reaches-driver.md)):
+- 2026-11-26, TinyWhoopPlayground, этап долга D-62 ([отчёт](../../TinyWhoopPlayground/Docs/02_Journal/debt/stage-d62-flag-reaches-driver.md)):
   **закрыто прибором, не правилом.** Общий разбор `scripts/cli.mjs` у всех двенадцати драйверов `npm run`: свой флаг в окружении
   и не в аргументах — код 2 до замка, сервера и браузера, со строкой прямой команды `node`. **Ещё два вида потери без следа**
   (замер этапа, тот же npm 11.12.1): имя, которое начинает ключ npm, раскрывается — `--view=fpv` → `viewer=fpv`
@@ -71,7 +71,7 @@ status: confirmed
   `--lang=ru` → `-l -a -n -g` и позиционный `ru`, без предупреждения. Сверка с `npm config ls` ловит первое, второе — только
   настоящий `npm run` без `--` со всеми именами. Флаги `--tag`, `--only`, `--view`, `--lang`, `--map` переименованы. И третье: массив
   с `'--'`, переданный в PowerShell раскрытием (`npm run @args`), `--` сохраняет — флаги доходят; съедается только набранный `--`.
-- 2026-11-27, TinyWhoopPlayground, ревью Codex D-62, круги 1–2 ([файл](../../TinyWhoopPlayground/Docs/02_Journal/reviews/stage-d62-codex.md)):
+- 2026-11-27, TinyWhoopPlayground, ревью Codex D-62, круги 1–2 ([файл](../../TinyWhoopPlayground/Docs/02_Journal/debt/reviews/stage-d62-codex.md)):
   **отказ видит флаг в окружении, но значение там уже не то, что набрано**, и подсказка, собранная из него, может сделать другое.
   Замер (PowerShell 5.1, npm 11.12.1): `--k=undefined` пропадает совсем; `--k=`, `=false`, `=null` приходят одинаково как `""`;
   голый `--k` и `--k=true` — одинаково как `true`; `--k=a,b` через `npm.ps1` — как `a b`, **и с `'--'` тоже** (обход из строки

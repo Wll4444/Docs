@@ -19,8 +19,8 @@ status: new
 Ещё в плане два тега хранилища оказались созданы в одну секунду (`debt-33` и `debt-33-rc`), поэтому «слит ли этап»
 решает достижимость, а не дата. Исправлено чтением графа (`git rev-list --parents`, потомки коммита). Пробы — с одной
 датой у всех коммитов и тегов; поломки «без `--topo-order`» и «без графа» валят живые пробы. [Отчёт
-P4](../Projects/TinyWhoopPlayground/02_Journal/stage-p4-folder-status.md), находки 1 и 7;
-[ревью](../Projects/TinyWhoopPlayground/02_Journal/reviews/process-p4-codex.md).
+P4](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p4-folder-status.md), находки 1 и 7;
+[ревью](../Projects/TinyWhoopPlayground/02_Journal/process/reviews/process-p4-codex.md).
 
 **Почему важно другим.** Скрипты этих проектов пишутся быстро и проверяются на истории, которую агент создаёт сам —
 за секунды, то есть с равными датами. Дата и порядок вывода совпадают с графом почти всегда, поэтому ошибка не видна

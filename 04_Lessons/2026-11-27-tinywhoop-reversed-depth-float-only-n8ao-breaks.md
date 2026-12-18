@@ -1,6 +1,6 @@
 ---
 date: 2026-11-27
-source: TinyWhoopPlayground, этап PG06b (кандидат `stage-pg06b-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-pg06b-background-depth.md`, находки 2, 3, 7
+source: TinyWhoopPlayground, этап PG06b (кандидат `stage-pg06b-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/playground/stage-pg06b-background-depth.md`, находки 2, 3, 7
 tags: [rendering, performance, testing]
 applies: проекты на three.js с постобработкой (postprocessing, N8AO), близкой ближней плоскостью и далёким фоном
 status: new

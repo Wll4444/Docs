@@ -1,6 +1,6 @@
 ---
 date: 2026-10-13
-source: TinyWhoopPlayground, этап 6 (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-06-impacts-and-turtle.md`, `src/dev/cameraWatch.ts`)
+source: TinyWhoopPlayground, этап 6 (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-06-impacts-and-turtle.md`, `src/dev/cameraWatch.ts`)
 tags: [harness, testing, rendering]
 applies: проекты, где прибор сравнивает позы three.js и Rapier углом (`decompose` + `Quaternion.angleTo`)
 status: new

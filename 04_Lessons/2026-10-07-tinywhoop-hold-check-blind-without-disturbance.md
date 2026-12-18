@@ -1,6 +1,6 @@
 ---
 date: 2026-10-07
-source: TinyWhoopPlayground, этап 4b (отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-04b-rates-and-controller.md`, находка 2; долг D-19)
+source: TinyWhoopPlayground, этап 4b (отчёт `TinyWhoopPlayground/Docs/02_Journal/game/stage-04b-rates-and-controller.md`, находка 2; долг D-19)
 tags: [testing, physics]
 applies: проекты, которые проверяют «удерживает ли» — регулятор, стабилизацию, следование — в упрощённой модели мира
 status: new

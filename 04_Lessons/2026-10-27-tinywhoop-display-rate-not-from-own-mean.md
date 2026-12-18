@@ -1,6 +1,6 @@
 ---
 date: 2026-10-27
-source: TinyWhoopPlayground, этап L07.2 (ревью Codex L07, R2; долг D-53), отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-l07.2-human-frames.md`
+source: TinyWhoopPlayground, этап L07.2 (ревью Codex L07, R2; долг D-53), отчёт `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l07.2-human-frames.md`
 tags: [performance, harness, testing]
 applies: проекты, которые считают пропущенные кадры или рывки (FPS, jank) у человека или бота и судят их по порогам, заданным для частоты дисплея
 status: new

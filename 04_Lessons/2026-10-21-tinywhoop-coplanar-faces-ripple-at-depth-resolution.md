@@ -1,6 +1,6 @@
 ---
 date: 2026-10-21
-source: TinyWhoopPlayground, этап L03 (кандидат `stage-l03-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/stage-l03-first-flight.md`, находки 2–3
+source: TinyWhoopPlayground, этап L03 (кандидат `stage-l03-rc`), отчёт `TinyWhoopPlayground/Docs/02_Journal/levels/stage-l03-first-flight.md`, находки 2–3
 tags: [rendering, testing]
 applies: проекты с декалями или разметкой, приподнятыми над поверхностью, и с уровнями из коробок, которые касаются и перекрываются; особенно с близкой ближней плоскостью камеры
 status: new

@@ -14,7 +14,7 @@ status: accepted 2026-12-10
 > `@AGENTS.md`», требовало открыть `CLAUDE.md`). `Games/AGENTS.md` и `Games/CLAUDE.md` — коммит `f5f2331` в
 > `C:\Projects\Games`; протокол ревью Codex — коммит этого этапа в `Docs`. Сверх предложения: строка 18 `Games/AGENTS.md`
 > (обязанности «in CLAUDE.md») и строка 6 `Games/CLAUDE.md`.
-> [Отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-p7-codex-agents-md.md).
+> [Отчёт](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p7-codex-agents-md.md).
 
 # Вести ревьюера Codex к AGENTS.md проекта: у проекта на общем AGENTS.md файл `CLAUDE.md` — только заглушка `@AGENTS.md`
 
@@ -29,7 +29,7 @@ status: accepted 2026-12-10
   инструкции также поручают прочитать соответствующие `CLAUDE.md`». Ожидаемый ответ первого чата там — «общий
   AGENTS.md, общий CLAUDE.md, локальные файлы и правила игры».
 
-Проба B этапа ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/stage-p5-agents-md.md), «Проверка», критерий 1)
+Проба B этапа ([отчёт](../Projects/TinyWhoopPlayground/02_Journal/process/stage-p5-agents-md.md), «Проверка», критерий 1)
 показала: Codex сам получает `AGENTS.md` проекта целиком, до первого инструмента. Буквальное исполнение ничего не
 ломает — Codex прочтёт строку `@AGENTS.md`. Но указатель ложный: архитектуры в `CLAUDE.md` уже нет. Ревьюер, который не
 нашёл её там, может решить, что правил у проекта нет.
