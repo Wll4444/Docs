@@ -43,3 +43,6 @@ status: open
 **Чем рискуем, если не сделать.** Ссылка в комментарии ведёт к несуществующему файлу; агент ищет его или, хуже,
 создаёт — а созданный `CLAUDE.md` снова гасит все `AGENTS.md` (в TinyWhoop это ловит `npm test`, в других проектах —
 нет).
+
+Применено в Nature, Б-4 (`stage-b4`), коммиты `7340b1f`, `a139814`: упоминания заменены, `codex-implementation.md` ссылается на
+`implementer.md`, `CLAUDE.md` в репозитории ловит `npm test` (`scripts/links.test.mjs`). Golf, Darts и Template — нет.

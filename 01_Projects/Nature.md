@@ -65,6 +65,8 @@ updated: 2026-12-27
 - **Общий разбор флагов** (П-8): `scripts/cli.mjs` с `cli.test.mjs` — флаг, съеденный npm в PowerShell, даёт отказ, а не
   прогон без него; имена проверяет настоящий `npm run`. Образец — TinyWhoop, здесь ещё флаги с `no-` и нет готовой
   команды: [отчёт П-8](../Projects/Nature/02_Journal/stage-p8-cli-flags.md); перенос в Template — в Inbox.
+- **Тест ссылок** (Б-4): `scripts/links.mjs` с `links.test.mjs` — относительная ссылка `.md` в никуда и `CLAUDE.md` в
+  репозитории краснят `npm test`: [отчёт Б-4](../Projects/Nature/02_Journal/stage-b4-doc-links.md). Чего не видит — D-38 … D-43.
 
 ## Происхождение
 

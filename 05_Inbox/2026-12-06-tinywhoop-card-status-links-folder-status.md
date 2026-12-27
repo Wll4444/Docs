@@ -31,3 +31,6 @@ TinyWhoopPlayground перевести на эту форму при перво�
 Применено в Template, `process-p2`, 2026-12-27: файл статуса `Template/Docs/02_Journal/status/main.md`, карточка
 [Template](../01_Projects/Template.md) ссылается на него и не повторяет этапы. Правило в `01_Projects/README.md` не
 тронуто: его правит владелец.
+
+Применено в Nature, Б-4 (`stage-b4`), 2026-12-27: карточка [Nature](../01_Projects/Nature.md) ссылается на файл статуса, коммит
+`cc07199` этого хранилища.
