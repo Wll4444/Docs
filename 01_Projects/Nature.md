@@ -4,7 +4,7 @@ path: C:\Projects\Games\Nature
 kind: песочница / шаблон ландшафта
 stack: R3F + Rapier + Zustand
 started: 2026-09-25
-updated: 2026-10-15
+updated: 2026-12-27
 ---
 
 # Nature
@@ -41,7 +41,7 @@ D-06 закрыты); у вида с земли до этого не было т
 перестал соблюдать целиком (и глобальную), вернула перезагрузка; прибор теперь проверяет ступень
 до таблицы (~10 с) и внутри каждого окна, браузер замеров — закреплённый Chromium из
 `playwright-core`; 2026-10-23 вторая сверка в другой день зелёная — D-01 закрыт; загрузка GPU теперь читается до и после каждого прогона, который мерит время (Blender посреди сверки молча сдвинул окно `perf`)
-([урок](../04_Lessons/2026-10-08-nature-gpu-time-belongs-to-a-clock-step.md), подтверждение). С 2026-10-08 Nature в пилоте Codex-ревью ([протокол](../00_Reference/codex-review-workflow.md)): первое ревью — проекта целиком на `95af829`, дальше по этапам с 5b (`AGENTS.md` проекта). Подробно в [журнале](../Projects/Nature/02_Journal/README.md). Б-1 (2026-11-17, перенос из TinyWhoop): харнесс получил прогоны браузера игрока — `--no-storage` (хранилище бросает; до правки 0 canvas) и `--no-autoplay` (без флага autoplay, настоящие жесты, чтения через CDP без жеста; до правки Escape → клавиша оставляла звук выключенным); оба дефекта исправлены (D-20, D-21), D-16 закрыт. Б-2 и Б-3 (2026-11-18, код — Codex по поручению владельца, закрыл Claude): риг держит свою камеру (D-22), `npm run chunks` по `dist/` и запросам в Chromium (D-23), dev-сервер узнаётся по `GET /__root` (D-24), потолок CLAUDE.md в символах тестом. Ревью Б-3 дало D-26 третье проявление — **дальше П-8 (флаги, которые съедает npm в PowerShell), затем этап 6**. Порядок для Codex-исполнителя — `Docs/06_Reference/codex-implementation.md` проекта ([урок](../04_Lessons/2026-11-18-nature-codex-implementer-follows-reviewer-scope.md)).
+([урок](../04_Lessons/2026-10-08-nature-gpu-time-belongs-to-a-clock-step.md), подтверждение). С 2026-10-08 Nature в пилоте Codex-ревью ([протокол](../00_Reference/codex-review-workflow.md)): первое ревью — проекта целиком на `95af829`, дальше по этапам с 5b (`AGENTS.md` проекта). Подробно в [журнале](../Projects/Nature/02_Journal/README.md). Б-1 (2026-11-17, перенос из TinyWhoop): харнесс получил прогоны браузера игрока — `--no-storage` (хранилище бросает; до правки 0 canvas) и `--no-autoplay` (без флага autoplay, настоящие жесты, чтения через CDP без жеста; до правки Escape → клавиша оставляла звук выключенным); оба дефекта исправлены (D-20, D-21), D-16 закрыт. Б-2 и Б-3 (2026-11-18, код — Codex по поручению владельца, закрыл Claude): риг держит свою камеру (D-22), `npm run chunks` по `dist/` и запросам в Chromium (D-23), dev-сервер узнаётся по `GET /__root` (D-24), потолок CLAUDE.md в символах тестом. Ревью Б-3 дало D-26 третье проявление. П-8 (2026-12-27): флаг, который съел npm в PowerShell, неизвестен или пуст, — отказ с кодом 2 до сервера (`scripts/cli.mjs`, D-26 закрыт); `--view`, `--lang`, `--tag`, `--msaa`, `--only` теперь `--camera`, `--locale`, `--label`, `--samples`, `--pick` ([урок](../04_Lessons/2026-10-23-nature-powershell-npm-drops-double-dash.md), подтверждение). **Дальше П-9 (вердикт прибора), Б-4, затем этап 6**. Порядок для Codex-исполнителя — `Docs/06_Reference/codex-implementation.md` проекта ([урок](../04_Lessons/2026-11-18-nature-codex-implementer-follows-reviewer-scope.md)).
 
 ## Где что
 
@@ -84,6 +84,9 @@ D-06 закрыты); у вида с земли до этого не было т
   предложение о переносе в Template — в Inbox. С П-7 — `heldStep` (ступень до таблицы и внутри
   окна: отсчёт «GPU idle» — отказ) и закреплённый Chromium из `playwright-core` (`npm run browser`,
   версия в записи): [отчёт П-7](../Projects/Nature/02_Journal/stage-p7-clock-step.md).
+- **Общий разбор флагов** (П-8): `scripts/cli.mjs` с `cli.test.mjs` — флаг, съеденный npm в PowerShell, даёт отказ, а не
+  прогон без него; имена проверяет настоящий `npm run`. Образец — TinyWhoop, здесь ещё флаги с `no-` и нет готовой
+  команды: [отчёт П-8](../Projects/Nature/02_Journal/stage-p8-cli-flags.md); перенос в Template — в Inbox.
 
 ## Происхождение
 
