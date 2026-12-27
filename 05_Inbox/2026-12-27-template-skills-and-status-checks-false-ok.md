@@ -22,6 +22,8 @@ status: open
 - `scripts/skills.mjs`: `sourceProblems()` и его вызов до `writeCopy`; тест самой команды `--write`.
 - `scripts/stageStatus.mjs` в Nature: `apart` и `seen` в `readRepo`/`judge`, список `CLOSING_TAGS`. Семейства там свои:
   есть `stage-01a`, `stage-b1`, `stage-p2` — список Template не годится.
+  Известный предел `seen` (ревью, круг 2, R8; долг Template T-28): после слияния параллельных закрытий отказ снимает любая
+  правка файла статуса, даже пустая строка. Перенося, лучше сразу сравнивать `last_closed` и «Дальше».
 - `scripts/folderStatus.mjs` TinyWhoopPlayground устроен иначе, на эти случаи не проверялся: проверить.
 
 **Чем рискуем, если не сделать.** Перенос или переименование `.agents/` молча оставит Claude без скилов.
