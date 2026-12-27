@@ -27,3 +27,7 @@ TinyWhoopPlayground перевести на эту форму при перво�
 других проектов — карточку, чат этапа — файл. Карточка TinyWhoop и так самая длинная (урок
 [о растущей строке](../04_Lessons/2026-11-16-tinywhoop-line-ceiling-misses-a-growing-line.md)), и каждое закрытие
 каждой линии продолжает её дописывать.
+
+Применено в Template, `process-p2`, 2026-12-27: файл статуса `Template/Docs/02_Journal/status/main.md`, карточка
+[Template](../01_Projects/Template.md) ссылается на него и не повторяет этапы. Правило в `01_Projects/README.md` не
+тронуто: его правит владелец.

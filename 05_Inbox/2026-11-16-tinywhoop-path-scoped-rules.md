@@ -46,3 +46,7 @@ status: open
 - Пункт 2 — практика «переносить в `.claude/rules/`» — в нынешнем виде предлагать не стоит.
 - Из пункта 1 в силе хук `InstructionsLoaded`: в TinyWhoop он остался прибором (`scripts/rulesLog.mjs`). Проверка
   `.claude/rules` ушла из теста вместе с правилами.
+
+*2026-12-27, Template, `process-p2`:* хук `InstructionsLoaded` не берём — решение владельца по
+[плану переноса](../Projects/Template/01_Specs/inbox_backport_plan.md), вопрос 5: лог никто не читает, а известную причину
+незагрузки (`CLAUDE.md` в цепочке папок) поймает тест этапа `process-p3`.
